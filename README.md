@@ -13,6 +13,16 @@ O repositório funciona como um pequeno livro: cada aula tem um **roteiro** em M
 
 ---
 
+## 📦 Projetos do Grupo — Sudoeste do Paraná (Anika Kennedy, Marlon Barbosa, Tassiane Anzolin)
+
+| Projeto | Pasta | Tema | Entregáveis Principais |
+|---|---|---|---|
+| **P1** | [`p1/`](p1/) | Elementos meteorológicos ($T \to Q_g \to R_n \to ET_o$ PT) | [Artigo](p1/Artigo%20P1%20Sudoeste.docx) · [Notebook](p1/P1%20Sudoeste%20Final.ipynb) · [Resultados](p1/resultados/) |
+| **P2** | [`p2/`](p2/) | Bases climáticas (POWER/ERA5/CHIRPS vs Xavier), 5 métodos de $ET_o$ e Balanço Hídrico | [Artigo RBClima](p2/Artigo_P2_RBClima_diagramado.docx) · [Slides](p2/Base%20de%20dados%20e%20m%C3%A9todo%20de%20ETo%20no%20balan%C3%A7o%20h%C3%ADdrico%20do%20Sudoeste%20do%20Paran%C3%A1.pptx) · [Notebook v13](p2/P2_Sudoeste_Chuva_ETo_BH_v13_executado.ipynb) |
+| **P3** | [`p3/`](p3/) | MZA-FAO (Soja + Milho 2ª safra), Sucessão, ENOS, IBGE/ZARC e Sensibilidade (`AD`, P1, P2) | [Artigo RBClima](p3/Artigo_P3_Sudoeste_RBClima.docx) · [Slides (22)](p3/P3_Sudoeste_PR_visual.pptx) · [Roteiro](p3/roteiro-apresentacao-P3.docx) · [Notebook](p3/P3_Sudoeste_MZA_FAO.ipynb) · [Figuras](p3/figuras/) · [Resultados](p3/resultados/) |
+
+---
+
 ## 🚀 Acesso rápido
 
 | Aula | Tema | Roteiro | Notebook | Script GEE |

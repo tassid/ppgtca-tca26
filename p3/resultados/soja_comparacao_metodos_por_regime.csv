@@ -1,0 +1,4 @@
+﻿regime_EC,n_ciclos,PPf_med,PA_prod_med,PA_unica_med,diff_unica_prod_med,diff_unica_prod_p95,PA_cad50_med,diff_cad50_cresc_med,DEF_med
+"Seca severa (EC <= 0,50)",527,5378.3,1878.0,3852.3,1974.3,2643.8,1912.7,34.7,176.7
+"Déficit moderado (0,50 < EC <= 0,80)",982,5305.2,3533.8,4550.2,1016.5,1607.2,3555.5,21.8,83.6
+"Favorável (EC > 0,80)",1131,5138.7,4654.7,4885.2,230.5,607.2,4646.3,-8.3,26.8

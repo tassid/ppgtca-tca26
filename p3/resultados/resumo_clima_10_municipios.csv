@@ -1,0 +1,11 @@
+chave,municipio,alt_m,fonte,Chuva_mm_ano,ETo_PM_mm_ano,Tmed_C,Qg_MJ_m2_d,Tmin_abs_C,dias_geada_Tmin_lt_2,n_dias,n_decendios
+palmas,Palmas,1198.6,POWER_calibrado_Xavier_P2,1886.7,1064.4,16.72,16.2,-5.63,407,9131,900
+clevelandia,Clevelândia,894.7,POWER_calibrado_Xavier_P2,1924.3,1138.2,18.63,16.35,-3.3,168,9131,900
+coronel_vivida,Coronel Vivida,735.8,POWER_calibrado_Xavier_P2,1919.6,1200.5,20.33,16.71,-2.26,72,9131,900
+pato_branco,Pato Branco,702.0,BR-DWGD_diario_real,1848.0,1242.0,20.67,16.78,-1.61,71,9131,900
+chopinzinho,Chopinzinho,648.8,POWER_calibrado_Xavier_P2,1869.6,1151.2,19.84,16.54,-2.85,101,9131,900
+francisco_beltrao,Francisco Beltrão,584.0,BR-DWGD_diario_real,1946.7,1261.8,20.79,16.94,-1.67,73,9131,900
+dois_vizinhos,Dois Vizinhos,545.0,BR-DWGD_diario_real,1889.5,1263.1,20.73,16.96,-2.24,90,9131,900
+planalto,Planalto,426.7,POWER_calibrado_Xavier_P2,1897.2,1289.7,22.0,17.04,-0.3,33,9131,900
+realeza,Realeza,375.2,POWER_calibrado_Xavier_P2,1800.3,1291.2,22.22,17.0,-0.14,29,9131,900
+capanema,Capanema,276.0,POWER_calibrado_Xavier_P2,1787.5,1311.8,22.56,17.09,0.21,22,9131,900
