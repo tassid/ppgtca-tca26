@@ -1,0 +1,201 @@
+cultura,recorte,variavel,alt_m,grupo,n,media,dp,cv_pct,mediana,iqr,p10,p90,tukey_cld,dunn_cld
+Soja,Todas_11_datas,PPf,1198.6,Palmas,264,5159.19,236.97,4.59,5175.41,369.31,4845.62,5454.38,de,de
+Soja,Todas_11_datas,PPf,894.7,Clevelândia,264,5112.36,205.49,4.02,5122.27,278.7,4840.65,5365.43,e,f
+Soja,Todas_11_datas,PPf,735.8,Coronel Vivida,264,5203.32,188.71,3.63,5211.51,263.69,4958.49,5418.69,cd,cd
+Soja,Todas_11_datas,PPf,702.0,Pato Branco,264,5230.53,178.1,3.41,5247.72,256.35,4983.53,5437.81,bc,bc
+Soja,Todas_11_datas,PPf,648.8,Chopinzinho,264,5142.5,196.32,3.82,5159.98,246.09,4853.3,5365.23,e,ef
+Soja,Todas_11_datas,PPf,584.0,Francisco Beltrão,264,5270.33,185.88,3.53,5290.28,257.45,5014.11,5492.87,b,b
+Soja,Todas_11_datas,PPf,545.0,Dois Vizinhos,264,5261.53,187.47,3.56,5282.12,273.22,4997.48,5482.18,b,b
+Soja,Todas_11_datas,PPf,426.7,Planalto,264,5357.65,192.57,3.59,5372.69,288.8,5100.69,5586.97,a,a
+Soja,Todas_11_datas,PPf,375.2,Realeza,264,5361.49,190.83,3.56,5369.77,270.92,5106.68,5597.0,a,a
+Soja,Todas_11_datas,PPf,276.0,Capanema,264,5385.77,190.67,3.54,5399.98,260.27,5135.15,5618.21,a,a
+Soja,Todas_11_datas,PA,1198.6,Palmas,264,4198.16,770.3,18.35,4390.38,831.01,3219.23,4928.63,a,a
+Soja,Todas_11_datas,PA,894.7,Clevelândia,264,3856.37,980.04,25.41,4156.91,1383.07,2255.61,4860.32,bc,bc
+Soja,Todas_11_datas,PA,735.8,Coronel Vivida,264,3817.0,1036.44,27.15,4020.24,1321.69,2085.77,4914.23,bcd,bcd
+Soja,Todas_11_datas,PA,702.0,Pato Branco,264,3527.21,1097.23,31.11,3742.57,1566.41,1859.3,4812.85,de,e
+Soja,Todas_11_datas,PA,648.8,Chopinzinho,264,3895.39,971.49,24.94,4191.17,1217.31,2403.99,4874.91,b,b
+Soja,Todas_11_datas,PA,584.0,Francisco Beltrão,264,3495.66,1157.54,33.11,3650.03,1772.39,1802.44,4840.56,e,e
+Soja,Todas_11_datas,PA,545.0,Dois Vizinhos,264,3533.78,1102.08,31.19,3799.91,1620.4,2003.38,4819.65,de,de
+Soja,Todas_11_datas,PA,426.7,Planalto,264,3573.98,1251.52,35.02,3881.01,1931.84,1580.27,5026.33,cde,bcde
+Soja,Todas_11_datas,PA,375.2,Realeza,264,3514.7,1249.85,35.56,3766.92,1899.69,1587.29,5040.97,e,cde
+Soja,Todas_11_datas,PA,276.0,Capanema,264,3422.23,1249.38,36.51,3602.93,1714.22,1534.29,5034.03,e,e
+Soja,Todas_11_datas,EC,1198.6,Palmas,264,0.82,0.16,19.29,0.86,0.19,0.6,0.98,a,a
+Soja,Todas_11_datas,EC,894.7,Clevelândia,264,0.76,0.2,26.39,0.81,0.28,0.43,0.97,ab,b
+Soja,Todas_11_datas,EC,735.8,Coronel Vivida,264,0.74,0.21,28.15,0.78,0.28,0.38,0.96,bc,bc
+Soja,Todas_11_datas,EC,702.0,Pato Branco,264,0.68,0.22,32.22,0.7,0.33,0.34,0.94,cd,d
+Soja,Todas_11_datas,EC,648.8,Chopinzinho,264,0.76,0.2,25.87,0.82,0.26,0.45,0.97,ab,ab
+Soja,Todas_11_datas,EC,584.0,Francisco Beltrão,264,0.67,0.23,34.13,0.69,0.36,0.32,0.94,d,d
+Soja,Todas_11_datas,EC,545.0,Dois Vizinhos,264,0.67,0.22,32.3,0.71,0.35,0.36,0.93,d,d
+Soja,Todas_11_datas,EC,426.7,Planalto,264,0.67,0.24,36.06,0.71,0.39,0.28,0.95,d,cd
+Soja,Todas_11_datas,EC,375.2,Realeza,264,0.66,0.24,36.62,0.7,0.38,0.29,0.95,d,d
+Soja,Todas_11_datas,EC,276.0,Capanema,264,0.64,0.24,37.64,0.67,0.36,0.28,0.95,d,d
+Soja,Todas_11_datas,DEF_ciclo,1198.6,Palmas,264,39.15,33.17,84.71,26.8,38.47,7.8,84.74,d,c
+Soja,Todas_11_datas,DEF_ciclo,894.7,Clevelândia,264,58.05,50.77,87.46,39.75,59.55,12.01,134.7,c,b
+Soja,Todas_11_datas,DEF_ciclo,735.8,Coronel Vivida,264,65.38,53.19,81.36,48.2,65.5,11.96,159.14,c,b
+Soja,Todas_11_datas,DEF_ciclo,702.0,Pato Branco,264,86.24,62.96,73.0,68.95,80.2,20.01,178.08,b,a
+Soja,Todas_11_datas,DEF_ciclo,648.8,Chopinzinho,264,56.56,46.52,82.26,39.4,62.27,10.78,134.59,c,b
+Soja,Todas_11_datas,DEF_ciclo,584.0,Francisco Beltrão,264,91.89,68.22,74.24,76.9,87.27,19.69,189.69,ab,a
+Soja,Todas_11_datas,DEF_ciclo,545.0,Dois Vizinhos,264,88.19,63.92,72.48,75.4,83.55,19.72,172.74,ab,a
+Soja,Todas_11_datas,DEF_ciclo,426.7,Planalto,264,93.29,73.16,78.42,75.15,101.65,16.78,204.66,ab,a
+Soja,Todas_11_datas,DEF_ciclo,375.2,Realeza,264,95.9,73.2,76.33,74.65,107.62,18.96,211.34,ab,a
+Soja,Todas_11_datas,DEF_ciclo,276.0,Capanema,264,103.85,73.97,71.23,91.2,103.95,19.88,222.0,a,a
+Soja,Janela_ZARC_OutNov,PPf,1198.6,Palmas,144,5272.76,204.01,3.87,5307.57,284.01,4964.32,5492.72,cd,cd
+Soja,Janela_ZARC_OutNov,PPf,894.7,Clevelândia,144,5210.89,164.46,3.16,5211.6,199.92,4990.88,5409.27,e,e
+Soja,Janela_ZARC_OutNov,PPf,735.8,Coronel Vivida,144,5299.77,149.24,2.82,5310.61,149.98,5131.9,5449.38,c,cd
+Soja,Janela_ZARC_OutNov,PPf,702.0,Pato Branco,144,5328.19,137.94,2.59,5334.62,142.39,5165.47,5482.45,bc,bc
+Soja,Janela_ZARC_OutNov,PPf,648.8,Chopinzinho,144,5237.55,162.08,3.09,5237.64,167.81,5048.23,5429.4,de,de
+Soja,Janela_ZARC_OutNov,PPf,584.0,Francisco Beltrão,144,5369.79,146.23,2.72,5388.26,169.98,5179.41,5530.61,b,b
+Soja,Janela_ZARC_OutNov,PPf,545.0,Dois Vizinhos,144,5359.5,151.13,2.82,5367.68,155.61,5168.29,5540.98,b,b
+Soja,Janela_ZARC_OutNov,PPf,426.7,Planalto,144,5462.02,153.48,2.81,5464.23,173.62,5244.67,5638.26,a,a
+Soja,Janela_ZARC_OutNov,PPf,375.2,Realeza,144,5465.07,152.63,2.79,5460.23,188.96,5247.05,5642.23,a,a
+Soja,Janela_ZARC_OutNov,PPf,276.0,Capanema,144,5489.07,153.22,2.79,5490.94,174.1,5280.62,5672.92,a,a
+Soja,Janela_ZARC_OutNov,PA,1198.6,Palmas,144,4292.03,686.45,15.99,4396.44,882.14,3440.36,4942.93,a,a
+Soja,Janela_ZARC_OutNov,PA,894.7,Clevelândia,144,3929.77,964.71,24.55,4167.84,1412.53,2454.5,4916.89,abc,abc
+Soja,Janela_ZARC_OutNov,PA,735.8,Coronel Vivida,144,3884.52,1013.79,26.1,4095.72,1313.15,2297.77,5017.36,bcd,abc
+Soja,Janela_ZARC_OutNov,PA,702.0,Pato Branco,144,3561.93,1113.36,31.26,3651.08,1619.82,1859.3,4876.41,cd,c
+Soja,Janela_ZARC_OutNov,PA,648.8,Chopinzinho,144,4001.23,921.42,23.03,4253.86,1221.07,2701.01,4968.82,ab,ab
+Soja,Janela_ZARC_OutNov,PA,584.0,Francisco Beltrão,144,3565.82,1196.58,33.56,3693.0,1848.08,1777.35,4927.58,cd,bc
+Soja,Janela_ZARC_OutNov,PA,545.0,Dois Vizinhos,144,3610.23,1080.91,29.94,3824.77,1404.42,2003.38,4910.2,bcd,bc
+Soja,Janela_ZARC_OutNov,PA,426.7,Planalto,144,3670.04,1238.42,33.74,3994.97,1829.89,1739.87,5066.66,bcd,bc
+Soja,Janela_ZARC_OutNov,PA,375.2,Realeza,144,3590.76,1247.46,34.74,3903.67,1884.13,1691.92,5070.44,cd,bc
+Soja,Janela_ZARC_OutNov,PA,276.0,Capanema,144,3512.1,1202.44,34.24,3588.49,1668.99,1752.46,5069.13,d,c
+Soja,Janela_ZARC_OutNov,EC,1198.6,Palmas,144,0.82,0.14,17.25,0.85,0.17,0.64,0.97,a,a
+Soja,Janela_ZARC_OutNov,EC,894.7,Clevelândia,144,0.76,0.19,25.6,0.81,0.28,0.46,0.96,ab,abc
+Soja,Janela_ZARC_OutNov,EC,735.8,Coronel Vivida,144,0.74,0.2,27.17,0.78,0.28,0.42,0.96,bc,bcd
+Soja,Janela_ZARC_OutNov,EC,702.0,Pato Branco,144,0.67,0.22,32.42,0.69,0.34,0.34,0.94,cd,de
+Soja,Janela_ZARC_OutNov,EC,648.8,Chopinzinho,144,0.77,0.19,24.17,0.83,0.25,0.49,0.97,ab,ab
+Soja,Janela_ZARC_OutNov,EC,584.0,Francisco Beltrão,144,0.67,0.23,34.82,0.68,0.37,0.32,0.94,cd,de
+Soja,Janela_ZARC_OutNov,EC,545.0,Dois Vizinhos,144,0.68,0.21,31.22,0.71,0.3,0.36,0.92,cd,de
+Soja,Janela_ZARC_OutNov,EC,426.7,Planalto,144,0.68,0.24,34.91,0.72,0.38,0.31,0.94,cd,cde
+Soja,Janela_ZARC_OutNov,EC,375.2,Realeza,144,0.66,0.24,35.85,0.7,0.38,0.3,0.94,cd,de
+Soja,Janela_ZARC_OutNov,EC,276.0,Capanema,144,0.64,0.23,35.44,0.65,0.32,0.32,0.94,d,e
+Soja,Janela_ZARC_OutNov,DEF_ciclo,1198.6,Palmas,144,40.22,32.64,81.17,27.35,41.4,7.86,81.58,d,d
+Soja,Janela_ZARC_OutNov,DEF_ciclo,894.7,Clevelândia,144,60.03,53.16,88.55,42.55,60.73,11.66,136.17,cd,cd
+Soja,Janela_ZARC_OutNov,DEF_ciclo,735.8,Coronel Vivida,144,67.76,55.16,81.41,50.05,70.05,12.02,162.29,bc,bc
+Soja,Janela_ZARC_OutNov,DEF_ciclo,702.0,Pato Branco,144,89.66,66.43,74.1,78.15,81.55,19.17,190.82,ab,ab
+Soja,Janela_ZARC_OutNov,DEF_ciclo,648.8,Chopinzinho,144,57.43,47.32,82.39,41.55,68.72,10.36,133.41,cd,cd
+Soja,Janela_ZARC_OutNov,DEF_ciclo,584.0,Francisco Beltrão,144,94.97,72.62,76.46,80.05,89.8,18.14,199.18,a,a
+Soja,Janela_ZARC_OutNov,DEF_ciclo,545.0,Dois Vizinhos,144,90.67,68.12,75.13,81.5,75.6,19.13,177.39,ab,a
+Soja,Janela_ZARC_OutNov,DEF_ciclo,426.7,Planalto,144,96.07,76.63,79.76,75.45,101.65,15.99,233.98,a,ab
+Soja,Janela_ZARC_OutNov,DEF_ciclo,375.2,Realeza,144,99.36,76.96,77.45,81.45,106.38,18.33,232.98,a,a
+Soja,Janela_ZARC_OutNov,DEF_ciclo,276.0,Capanema,144,106.77,75.78,70.98,96.85,98.85,16.73,230.87,a,a
+Milho_2safra,Todas_9_datas,PPf,1198.6,Palmas,225,3725.46,1317.02,35.35,3639.81,2184.07,1939.52,5535.74,e,e
+Milho_2safra,Todas_9_datas,PPf,894.7,Clevelândia,225,4514.71,1179.68,26.13,4461.97,2065.91,2959.4,6104.08,d,d
+Milho_2safra,Todas_9_datas,PPf,735.8,Coronel Vivida,225,5240.87,1090.76,20.81,5204.27,1887.25,3807.84,6688.21,bc,bc
+Milho_2safra,Todas_9_datas,PPf,702.0,Pato Branco,225,5389.25,1089.01,20.21,5324.59,1883.31,3903.25,6824.46,b,b
+Milho_2safra,Todas_9_datas,PPf,648.8,Chopinzinho,225,5004.01,1089.97,21.78,4958.97,1919.5,3570.66,6479.51,c,c
+Milho_2safra,Todas_9_datas,PPf,584.0,Francisco Beltrão,225,5442.64,1107.76,20.35,5395.47,1922.49,3949.11,6901.14,b,b
+Milho_2safra,Todas_9_datas,PPf,545.0,Dois Vizinhos,225,5423.8,1100.98,20.3,5367.98,1946.86,3965.63,6875.93,b,b
+Milho_2safra,Todas_9_datas,PPf,426.7,Planalto,225,5786.14,1081.59,18.69,5695.06,1841.65,4314.88,7217.48,a,a
+Milho_2safra,Todas_9_datas,PPf,375.2,Realeza,225,5849.43,1063.98,18.19,5752.51,1815.4,4438.64,7274.83,a,a
+Milho_2safra,Todas_9_datas,PPf,276.0,Capanema,225,5959.87,1057.92,17.75,5876.73,1784.31,4527.46,7394.41,a,a
+Milho_2safra,Todas_9_datas,PA,1198.6,Palmas,225,2888.61,1370.57,47.45,2823.31,1924.69,1192.15,4804.99,b,c
+Milho_2safra,Todas_9_datas,PA,894.7,Clevelândia,225,3358.19,1415.3,42.14,3432.03,1724.69,1214.69,5298.33,ab,bc
+Milho_2safra,Todas_9_datas,PA,735.8,Coronel Vivida,225,3763.42,1541.28,40.95,3918.3,1695.57,1594.7,5664.51,a,a
+Milho_2safra,Todas_9_datas,PA,702.0,Pato Branco,225,3584.23,1606.7,44.83,3715.81,1830.35,1240.52,5500.82,a,ab
+Milho_2safra,Todas_9_datas,PA,648.8,Chopinzinho,225,3580.96,1509.52,42.15,3704.98,1794.65,1389.86,5564.8,a,ab
+Milho_2safra,Todas_9_datas,PA,584.0,Francisco Beltrão,225,3664.16,1582.47,43.19,3900.84,1792.28,1291.35,5448.01,a,ab
+Milho_2safra,Todas_9_datas,PA,545.0,Dois Vizinhos,225,3618.21,1616.04,44.66,3760.2,2092.02,1262.39,5614.69,a,ab
+Milho_2safra,Todas_9_datas,PA,426.7,Planalto,225,3799.32,1835.37,48.31,4194.15,2245.32,655.29,6093.79,a,a
+Milho_2safra,Todas_9_datas,PA,375.2,Realeza,225,3818.92,1832.0,47.97,4258.33,2253.17,825.6,6073.92,a,a
+Milho_2safra,Todas_9_datas,PA,276.0,Capanema,225,3755.61,1915.56,51.01,4189.91,2299.85,444.11,6117.65,a,a
+Milho_2safra,Todas_9_datas,PA_ajust_geada,1198.6,Palmas,225,1907.81,1900.98,99.64,1411.65,3579.97,0.0,4766.04,c,c
+Milho_2safra,Todas_9_datas,PA_ajust_geada,894.7,Clevelândia,225,2874.07,1817.86,63.25,3201.28,2977.98,0.0,5298.33,b,b
+Milho_2safra,Todas_9_datas,PA_ajust_geada,735.8,Coronel Vivida,225,3515.72,1808.41,51.44,3904.7,2341.79,166.76,5664.51,a,a
+Milho_2safra,Todas_9_datas,PA_ajust_geada,702.0,Pato Branco,225,3305.45,1816.94,54.97,3665.3,2974.21,85.46,5500.82,ab,ab
+Milho_2safra,Todas_9_datas,PA_ajust_geada,648.8,Chopinzinho,225,3242.92,1821.45,56.17,3626.71,2717.52,40.92,5564.8,ab,ab
+Milho_2safra,Todas_9_datas,PA_ajust_geada,584.0,Francisco Beltrão,225,3388.2,1798.09,53.07,3824.73,2751.42,391.36,5448.01,ab,ab
+Milho_2safra,Todas_9_datas,PA_ajust_geada,545.0,Dois Vizinhos,225,3262.12,1880.48,57.65,3557.1,2882.97,31.17,5614.69,ab,ab
+Milho_2safra,Todas_9_datas,PA_ajust_geada,426.7,Planalto,225,3661.6,1898.0,51.84,4150.9,2856.73,619.63,6093.79,a,a
+Milho_2safra,Todas_9_datas,PA_ajust_geada,375.2,Realeza,225,3706.35,1882.7,50.8,4219.45,2772.11,818.19,6073.92,a,a
+Milho_2safra,Todas_9_datas,PA_ajust_geada,276.0,Capanema,225,3639.49,1955.9,53.74,4091.79,2931.86,444.11,6117.65,a,a
+Milho_2safra,Todas_9_datas,EC,1198.6,Palmas,225,0.78,0.25,31.49,0.87,0.25,0.39,0.98,a,a
+Milho_2safra,Todas_9_datas,EC,894.7,Clevelândia,225,0.76,0.26,34.41,0.86,0.26,0.32,0.98,ab,ab
+Milho_2safra,Todas_9_datas,EC,735.8,Coronel Vivida,225,0.73,0.27,36.88,0.82,0.32,0.28,0.97,abc,abc
+Milho_2safra,Todas_9_datas,EC,702.0,Pato Branco,225,0.68,0.28,41.74,0.77,0.35,0.2,0.95,bc,c
+Milho_2safra,Todas_9_datas,EC,648.8,Chopinzinho,225,0.73,0.28,38.09,0.84,0.32,0.27,0.97,abc,abc
+Milho_2safra,Todas_9_datas,EC,584.0,Francisco Beltrão,225,0.69,0.29,41.36,0.79,0.35,0.19,0.96,bc,bc
+Milho_2safra,Todas_9_datas,EC,545.0,Dois Vizinhos,225,0.68,0.29,42.27,0.8,0.4,0.19,0.96,bc,c
+Milho_2safra,Todas_9_datas,EC,426.7,Planalto,225,0.67,0.31,46.32,0.81,0.4,0.11,0.96,bc,bc
+Milho_2safra,Todas_9_datas,EC,375.2,Realeza,225,0.67,0.31,46.24,0.8,0.42,0.12,0.96,c,c
+Milho_2safra,Todas_9_datas,EC,276.0,Capanema,225,0.65,0.32,49.36,0.77,0.44,0.08,0.95,c,c
+Milho_2safra,Todas_9_datas,DEF_ciclo,1198.6,Palmas,225,24.33,26.11,107.3,13.5,27.4,2.44,62.34,d,d
+Milho_2safra,Todas_9_datas,DEF_ciclo,894.7,Clevelândia,225,30.24,35.07,115.98,16.4,26.2,4.1,76.52,d,cd
+Milho_2safra,Todas_9_datas,DEF_ciclo,735.8,Coronel Vivida,225,35.38,35.86,101.34,21.7,34.5,5.94,86.36,bcd,bc
+Milho_2safra,Todas_9_datas,DEF_ciclo,702.0,Pato Branco,225,46.78,43.51,93.01,32.9,39.3,10.18,109.6,abc,a
+Milho_2safra,Todas_9_datas,DEF_ciclo,648.8,Chopinzinho,225,34.21,34.64,101.24,21.0,35.5,5.48,80.6,cd,c
+Milho_2safra,Todas_9_datas,DEF_ciclo,584.0,Francisco Beltrão,225,45.08,45.46,100.85,29.9,38.0,9.14,115.62,abc,ab
+Milho_2safra,Todas_9_datas,DEF_ciclo,545.0,Dois Vizinhos,225,47.36,46.25,97.66,32.6,44.0,9.82,113.14,ab,a
+Milho_2safra,Todas_9_datas,DEF_ciclo,426.7,Planalto,225,48.8,47.11,96.54,30.5,54.9,7.94,123.14,a,a
+Milho_2safra,Todas_9_datas,DEF_ciclo,375.2,Realeza,225,49.61,48.06,96.88,32.5,51.2,9.24,125.4,a,a
+Milho_2safra,Todas_9_datas,DEF_ciclo,276.0,Capanema,225,54.84,52.59,95.9,34.6,56.9,9.74,141.18,a,a
+Milho_2safra,Janela_ZARC_JanFev,PPf,1198.6,Palmas,150,4443.61,948.84,21.35,4509.17,1628.94,3183.83,5705.28,e,e
+Milho_2safra,Janela_ZARC_JanFev,PPf,894.7,Clevelândia,150,5162.19,850.69,16.48,5204.94,1419.77,4012.45,6257.14,d,d
+Milho_2safra,Janela_ZARC_JanFev,PPf,735.8,Coronel Vivida,150,5827.2,802.1,13.76,5868.39,1301.57,4747.57,6823.58,bc,bc
+Milho_2safra,Janela_ZARC_JanFev,PPf,702.0,Pato Branco,150,5973.34,796.71,13.34,6037.16,1300.02,4946.98,6958.66,b,b
+Milho_2safra,Janela_ZARC_JanFev,PPf,648.8,Chopinzinho,150,5594.65,794.54,14.2,5626.55,1296.5,4501.85,6604.89,c,c
+Milho_2safra,Janela_ZARC_JanFev,PPf,584.0,Francisco Beltrão,150,6037.06,816.62,13.53,6090.93,1320.3,4934.39,7028.65,b,b
+Milho_2safra,Janela_ZARC_JanFev,PPf,545.0,Dois Vizinhos,150,6020.28,803.92,13.35,6106.03,1281.86,4921.33,7013.56,b,b
+Milho_2safra,Janela_ZARC_JanFev,PPf,426.7,Planalto,150,6363.29,808.14,12.7,6390.43,1316.08,5281.73,7363.68,a,a
+Milho_2safra,Janela_ZARC_JanFev,PPf,375.2,Realeza,150,6417.4,792.96,12.36,6458.69,1299.46,5361.12,7415.84,a,a
+Milho_2safra,Janela_ZARC_JanFev,PPf,276.0,Capanema,150,6525.69,787.71,12.07,6558.45,1300.01,5452.33,7496.35,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA,1198.6,Palmas,150,3424.23,1280.54,37.4,3422.14,1614.26,1521.7,5155.51,b,b
+Milho_2safra,Janela_ZARC_JanFev,PA,894.7,Clevelândia,150,3764.61,1462.49,38.85,3861.61,1535.16,1298.64,5599.34,ab,ab
+Milho_2safra,Janela_ZARC_JanFev,PA,735.8,Coronel Vivida,150,4118.3,1599.6,38.84,4400.07,1697.83,1644.01,6091.12,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA,702.0,Pato Branco,150,3817.35,1747.72,45.78,4088.39,2072.26,1003.76,5948.77,ab,ab
+Milho_2safra,Janela_ZARC_JanFev,PA,648.8,Chopinzinho,150,3949.7,1525.18,38.62,4284.78,1820.21,1746.41,5838.64,ab,a
+Milho_2safra,Janela_ZARC_JanFev,PA,584.0,Francisco Beltrão,150,3869.1,1730.68,44.73,4231.77,2202.2,956.91,5765.07,ab,a
+Milho_2safra,Janela_ZARC_JanFev,PA,545.0,Dois Vizinhos,150,3866.06,1735.17,44.88,4197.18,2569.3,1263.12,5876.94,ab,a
+Milho_2safra,Janela_ZARC_JanFev,PA,426.7,Planalto,150,4018.28,1995.24,49.65,4542.04,2896.15,583.3,6317.06,ab,a
+Milho_2safra,Janela_ZARC_JanFev,PA,375.2,Realeza,150,4057.43,1966.74,48.47,4624.4,2652.26,821.13,6260.08,ab,a
+Milho_2safra,Janela_ZARC_JanFev,PA,276.0,Capanema,150,3928.62,2095.63,53.34,4419.05,3040.43,428.3,6353.24,ab,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,1198.6,Palmas,150,2648.44,1851.29,69.9,2939.05,3118.8,0.0,5146.27,b,b
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,894.7,Clevelândia,150,3567.51,1632.49,45.76,3828.82,2286.58,1129.82,5599.34,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,735.8,Coronel Vivida,150,4088.29,1634.21,39.97,4377.8,1785.23,1619.72,6091.12,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,702.0,Pato Branco,150,3784.12,1778.85,47.01,4031.77,2118.72,947.14,5948.77,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,648.8,Chopinzinho,150,3890.72,1584.13,40.72,4281.1,2075.07,1550.81,5838.64,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,584.0,Francisco Beltrão,150,3821.37,1769.22,46.3,4215.96,2432.21,752.83,5765.07,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,545.0,Dois Vizinhos,150,3816.09,1774.49,46.5,4185.32,2645.49,1209.01,5876.94,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,426.7,Planalto,150,4001.57,1997.35,49.91,4525.24,2974.85,583.3,6317.06,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,375.2,Realeza,150,4040.41,1968.67,48.72,4619.67,2735.05,821.13,6260.08,a,a
+Milho_2safra,Janela_ZARC_JanFev,PA_ajust_geada,276.0,Capanema,150,3911.66,2096.47,53.6,4370.38,3040.43,428.3,6353.24,a,a
+Milho_2safra,Janela_ZARC_JanFev,EC,1198.6,Palmas,150,0.77,0.23,30.12,0.85,0.25,0.4,0.98,a,a
+Milho_2safra,Janela_ZARC_JanFev,EC,894.7,Clevelândia,150,0.74,0.27,35.86,0.83,0.27,0.25,0.97,ab,ab
+Milho_2safra,Janela_ZARC_JanFev,EC,735.8,Coronel Vivida,150,0.72,0.27,37.21,0.8,0.32,0.25,0.96,abc,abc
+Milho_2safra,Janela_ZARC_JanFev,EC,702.0,Pato Branco,150,0.65,0.29,44.28,0.72,0.37,0.18,0.94,bc,c
+Milho_2safra,Janela_ZARC_JanFev,EC,648.8,Chopinzinho,150,0.71,0.26,36.79,0.8,0.33,0.27,0.97,abc,abc
+Milho_2safra,Janela_ZARC_JanFev,EC,584.0,Francisco Beltrão,150,0.65,0.29,44.43,0.74,0.41,0.17,0.94,bc,bc
+Milho_2safra,Janela_ZARC_JanFev,EC,545.0,Dois Vizinhos,150,0.65,0.29,44.3,0.73,0.48,0.19,0.95,bc,bc
+Milho_2safra,Janela_ZARC_JanFev,EC,426.7,Planalto,150,0.64,0.32,49.18,0.74,0.54,0.1,0.95,bc,bc
+Milho_2safra,Janela_ZARC_JanFev,EC,375.2,Realeza,150,0.64,0.31,48.18,0.75,0.44,0.11,0.95,bc,bc
+Milho_2safra,Janela_ZARC_JanFev,EC,276.0,Capanema,150,0.61,0.32,52.87,0.71,0.54,0.06,0.95,c,c
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,1198.6,Palmas,150,28.62,28.5,99.61,16.35,33.35,4.85,68.34,d,e
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,894.7,Clevelândia,150,36.89,39.9,108.18,20.45,37.05,6.6,96.13,d,de
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,735.8,Coronel Vivida,150,42.2,40.29,95.48,26.65,43.3,8.1,108.3,bcd,bcd
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,702.0,Pato Branco,150,55.56,47.93,86.25,41.6,46.35,14.47,128.97,abc,a
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,648.8,Chopinzinho,150,40.34,38.19,94.67,27.25,49.78,7.2,95.02,cd,cde
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,584.0,Francisco Beltrão,150,54.72,50.5,92.3,34.3,52.15,12.59,129.03,abc,abc
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,545.0,Dois Vizinhos,150,56.31,50.97,90.51,40.7,56.5,11.7,135.64,abc,ab
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,426.7,Planalto,150,58.92,52.59,89.26,34.55,71.92,11.51,149.24,ab,ab
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,375.2,Realeza,150,59.46,53.76,90.41,37.85,68.28,12.78,148.38,a,ab
+Milho_2safra,Janela_ZARC_JanFev,DEF_ciclo,276.0,Capanema,150,66.27,58.81,88.74,40.75,82.2,13.03,163.68,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,1198.6,Palmas,96,7305.32,1360.57,18.62,7491.61,1778.08,5308.72,8740.79,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,894.7,Clevelândia,96,7501.55,1554.2,20.72,7853.59,1891.74,5154.81,9188.23,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,735.8,Coronel Vivida,96,7804.16,1909.82,24.47,8442.44,2308.61,4949.52,9696.29,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,702.0,Pato Branco,96,7089.04,2226.02,31.4,7838.16,3418.4,4134.91,9561.08,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,648.8,Chopinzinho,96,7683.22,1839.89,23.95,8058.64,2718.28,4980.95,9599.42,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,584.0,Francisco Beltrão,96,7180.77,2308.04,32.14,8003.05,3590.9,3952.24,9709.8,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,545.0,Dois Vizinhos,96,7208.75,2219.98,30.8,7812.2,3613.44,4046.64,9670.88,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,426.7,Planalto,96,7235.87,2528.27,34.94,7818.64,3889.7,3264.8,9929.87,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,375.2,Realeza,96,7277.74,2555.59,35.12,7919.36,3470.31,3070.99,9979.31,a,a
+Sucessao,Antecipada_SetOut,PA_total_sistema,276.0,Capanema,96,6993.82,2576.11,36.83,7439.97,3887.96,3259.19,9909.21,a,a
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,1198.6,Palmas,96,6295.45,1811.21,28.77,6379.94,2997.86,4230.81,8537.63,b,b
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,894.7,Clevelândia,96,7245.67,1601.2,22.1,7519.84,1953.22,5048.19,9188.23,ab,ab
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,735.8,Coronel Vivida,96,7756.98,1944.36,25.07,8422.08,2410.64,4875.69,9696.29,a,a
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,702.0,Pato Branco,96,7040.9,2258.27,32.07,7742.18,3459.88,3816.62,9561.08,ab,ab
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,648.8,Chopinzinho,96,7614.66,1850.35,24.3,8009.81,2735.36,4936.6,9599.42,a,a
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,584.0,Francisco Beltrão,96,7109.48,2338.87,32.9,7910.35,3608.63,3879.45,9709.8,ab,a
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,545.0,Dois Vizinhos,96,7135.39,2242.07,31.42,7716.88,3660.59,3955.81,9670.88,ab,ab
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,426.7,Planalto,96,7209.33,2513.43,34.86,7741.56,3860.59,3264.8,9919.32,ab,a
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,375.2,Realeza,96,7250.93,2540.35,35.03,7916.15,3443.39,3070.99,9970.92,ab,a
+Sucessao,Antecipada_SetOut,PA_total_ajust_geada,276.0,Capanema,96,6967.09,2559.08,36.73,7405.57,3696.1,3259.19,9909.21,ab,ab

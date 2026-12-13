@@ -1,0 +1,15 @@
+﻿cultura,eixo,fator,cenario_min,PA_min,delta_min_pct,cenario_max,PA_max,delta_max_pct,PA_base,amplitude_kgha,amplitude_pct,RRMSE_max_vs_base_pct
+Milho_2a,Cultura_P3,"Índice de colheita Cc (0,35 vs 0,50)","Cc=0,35 (base)",3583.2,0.0,"Cc=0,50",5118.8,42.86,3583.2,1535.6,42.86,42.86
+Milho_2a,Estrutura_MZA,Penalização (Produtório vs Etapa única),Produtório (base),3583.2,0.0,"Etapa única (ky=1,25)",4352.5,21.47,3583.2,769.3,21.47,36.93
+Milho_2a,Clima_P2,Fonte/método de ETo (PM vs POWER vs HS),ETo_HS,3269.0,-8.77,ETo_POWER,3771.0,5.24,3583.2,502.0,14.01,13.91
+Milho_2a,Cultura_P3,"Coeficiente ky maturação (0,2 vs 1,25)","ky_mat=1,25",3323.8,-7.24,"ky_mat=0,2 (base)",3583.2,0.0,3583.2,259.4,7.24,17.55
+Milho_2a,Solo_P3,Tipo de solo PTF Saxton & Rawls (LVdf–CX),PTF_LVdf,3528.0,-1.54,PTF_CX,3707.6,3.47,3583.2,179.6,5.01,5.79
+Milho_2a,Solo_P3,"Água disponível AD (0,8 vs 1,2 mm/cm)",AD_0.8,3495.5,-2.45,AD_1.2,3645.6,1.74,3583.2,150.1,4.19,3.62
+Milho_2a,Solo_P3,Formulação de CAD (crescente vs fixa 50 mm),CAD_crescente (base),3583.2,0.0,CAD_fixa_50mm,3637.2,1.51,3583.2,54.0,1.51,8.13
+Milho_2a,Radiacao_P1,"Estimativa de Qg da P1 (CD, BC, HG vs Xavier)",Qg_P1_CD,3538.8,-1.24,Qg_P1_BC,3557.4,-0.72,3583.2,18.6,0.52,6.73
+Soja,Estrutura_MZA,Penalização (Produtório vs Etapa única),Produtório (base),3683.4,0.0,"Etapa única (ky=0,85)",4554.4,23.65,3683.4,871.0,23.65,30.71
+Soja,Clima_P2,Fonte/método de ETo (PM vs POWER vs HS),ETo_HS,3283.3,-10.86,ETo_POWER,3819.2,3.69,3683.4,535.9,14.55,13.62
+Soja,Solo_P3,Tipo de solo PTF Saxton & Rawls (LVdf–CX),PTF_LVdf,3614.9,-1.86,PTF_CX,3869.3,5.05,3683.4,254.4,6.91,6.14
+Soja,Solo_P3,"Água disponível AD (0,8 vs 1,2 mm/cm)",AD_0.8,3576.9,-2.89,AD_1.2,3769.1,2.33,3683.4,192.2,5.22,3.39
+Soja,Radiacao_P1,"Estimativa de Qg da P1 (CD, BC, HG vs Xavier)",Qg_P1_BC,3729.0,1.24,Qg_P1_HG,3763.4,2.17,3683.4,34.4,0.93,3.91
+Soja,Solo_P3,Formulação de CAD (crescente vs fixa 50 mm),CAD_crescente (base),3683.4,0.0,CAD_fixa_50mm,3694.9,0.31,3683.4,11.5,0.31,3.18

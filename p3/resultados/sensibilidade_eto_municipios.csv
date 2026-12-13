@@ -1,0 +1,61 @@
+﻿cultura,fonte_eto,chave,municipio,alt_m,ETo_ciclo_mm,delta_ETo_mm,PA_media,delta_PA_kgha,delta_PA_pct
+Soja,ETo_PM,palmas,Palmas,1198.6,482.0,0.0,4198.2,0.0,0.0
+Soja,ETo_PM,clevelandia,Clevelândia,894.7,511.6,0.0,3856.4,0.0,0.0
+Soja,ETo_PM,coronel_vivida,Coronel Vivida,735.8,533.7,0.0,3817.0,0.0,0.0
+Soja,ETo_PM,pato_branco,Pato Branco,702.0,547.9,0.0,3527.2,0.0,0.0
+Soja,ETo_PM,chopinzinho,Chopinzinho,648.8,513.0,0.0,3895.4,0.0,0.0
+Soja,ETo_PM,francisco_beltrao,Francisco Beltrão,584.0,558.2,0.0,3495.7,0.0,0.0
+Soja,ETo_PM,dois_vizinhos,Dois Vizinhos,545.0,556.8,0.0,3533.8,0.0,0.0
+Soja,ETo_PM,planalto,Planalto,426.7,572.1,0.0,3574.0,0.0,0.0
+Soja,ETo_PM,realeza,Realeza,375.2,571.9,0.0,3514.7,0.0,0.0
+Soja,ETo_PM,capanema,Capanema,276.0,578.8,0.0,3422.2,0.0,0.0
+Soja,ETo_POWER,palmas,Palmas,1198.6,457.1,-24.9,4324.8,126.6,3.02
+Soja,ETo_POWER,clevelandia,Clevelândia,894.7,514.4,2.8,3858.1,1.7,0.04
+Soja,ETo_POWER,coronel_vivida,Coronel Vivida,735.8,510.6,-23.1,3938.7,121.7,3.19
+Soja,ETo_POWER,pato_branco,Pato Branco,702.0,510.9,-37.0,3709.7,182.4,5.17
+Soja,ETo_POWER,chopinzinho,Chopinzinho,648.8,508.8,-4.2,3922.2,26.8,0.69
+Soja,ETo_POWER,francisco_beltrao,Francisco Beltrão,584.0,516.5,-41.7,3698.1,202.5,5.79
+Soja,ETo_POWER,dois_vizinhos,Dois Vizinhos,545.0,530.3,-26.5,3663.0,129.3,3.66
+Soja,ETo_POWER,planalto,Planalto,426.7,534.7,-37.4,3741.0,167.0,4.67
+Soja,ETo_POWER,realeza,Realeza,375.2,533.7,-38.1,3699.5,184.8,5.26
+Soja,ETo_POWER,capanema,Capanema,276.0,531.8,-46.9,3636.6,214.3,6.26
+Soja,ETo_HS,palmas,Palmas,1198.6,599.5,117.5,3729.0,-469.2,-11.18
+Soja,ETo_HS,clevelandia,Clevelândia,894.7,615.8,104.2,3476.1,-380.3,-9.86
+Soja,ETo_HS,coronel_vivida,Coronel Vivida,735.8,635.0,101.2,3426.6,-390.4,-10.23
+Soja,ETo_HS,pato_branco,Pato Branco,702.0,637.0,89.1,3192.2,-335.0,-9.5
+Soja,ETo_HS,chopinzinho,Chopinzinho,648.8,635.0,122.0,3423.0,-472.4,-12.13
+Soja,ETo_HS,francisco_beltrao,Francisco Beltrão,584.0,641.1,83.0,3202.7,-292.9,-8.38
+Soja,ETo_HS,dois_vizinhos,Dois Vizinhos,545.0,657.2,100.3,3150.4,-383.4,-10.85
+Soja,ETo_HS,planalto,Planalto,426.7,679.8,107.6,3182.2,-391.8,-10.96
+Soja,ETo_HS,realeza,Realeza,375.2,681.8,109.9,3087.7,-427.0,-12.15
+Soja,ETo_HS,capanema,Capanema,276.0,689.6,110.8,2963.3,-458.9,-13.41
+Milho_2a,ETo_PM,palmas,Palmas,1198.6,317.8,0.0,2888.6,0.0,0.0
+Milho_2a,ETo_PM,clevelandia,Clevelândia,894.7,339.6,0.0,3358.2,0.0,0.0
+Milho_2a,ETo_PM,coronel_vivida,Coronel Vivida,735.8,358.8,0.0,3763.4,0.0,0.0
+Milho_2a,ETo_PM,pato_branco,Pato Branco,702.0,369.3,0.0,3584.2,0.0,0.0
+Milho_2a,ETo_PM,chopinzinho,Chopinzinho,648.8,344.3,0.0,3581.0,0.0,0.0
+Milho_2a,ETo_PM,francisco_beltrao,Francisco Beltrão,584.0,374.0,0.0,3664.2,0.0,0.0
+Milho_2a,ETo_PM,dois_vizinhos,Dois Vizinhos,545.0,374.5,0.0,3618.2,0.0,0.0
+Milho_2a,ETo_PM,planalto,Planalto,426.7,383.7,0.0,3799.3,0.0,0.0
+Milho_2a,ETo_PM,realeza,Realeza,375.2,384.7,0.0,3818.9,0.0,0.0
+Milho_2a,ETo_PM,capanema,Capanema,276.0,390.9,0.0,3755.6,0.0,0.0
+Milho_2a,ETo_POWER,palmas,Palmas,1198.6,295.1,-22.8,2996.8,108.1,3.74
+Milho_2a,ETo_POWER,clevelandia,Clevelândia,894.7,331.7,-7.9,3412.7,54.5,1.62
+Milho_2a,ETo_POWER,coronel_vivida,Coronel Vivida,735.8,333.0,-25.8,3940.2,176.8,4.7
+Milho_2a,ETo_POWER,pato_branco,Pato Branco,702.0,326.7,-42.6,3848.9,264.7,7.38
+Milho_2a,ETo_POWER,chopinzinho,Chopinzinho,648.8,332.1,-12.2,3664.9,84.0,2.34
+Milho_2a,ETo_POWER,francisco_beltrao,Francisco Beltrão,584.0,328.5,-45.4,3944.2,280.0,7.64
+Milho_2a,ETo_POWER,dois_vizinhos,Dois Vizinhos,545.0,344.5,-30.0,3789.7,171.5,4.74
+Milho_2a,ETo_POWER,planalto,Planalto,426.7,347.5,-36.3,4020.2,220.9,5.81
+Milho_2a,ETo_POWER,realeza,Realeza,375.2,346.8,-37.8,4054.3,235.4,6.16
+Milho_2a,ETo_POWER,capanema,Capanema,276.0,345.6,-45.3,4037.9,282.3,7.52
+Milho_2a,ETo_HS,palmas,Palmas,1198.6,399.8,82.0,2595.0,-293.6,-10.16
+Milho_2a,ETo_HS,clevelandia,Clevelândia,894.7,409.9,70.3,3080.5,-277.7,-8.27
+Milho_2a,ETo_HS,coronel_vivida,Coronel Vivida,735.8,426.8,68.0,3450.9,-312.5,-8.3
+Milho_2a,ETo_HS,pato_branco,Pato Branco,702.0,425.2,56.0,3340.4,-243.9,-6.8
+Milho_2a,ETo_HS,chopinzinho,Chopinzinho,648.8,430.2,85.9,3168.5,-412.4,-11.52
+Milho_2a,ETo_HS,francisco_beltrao,Francisco Beltrão,584.0,426.7,52.8,3429.3,-234.9,-6.41
+Milho_2a,ETo_HS,dois_vizinhos,Dois Vizinhos,545.0,441.4,66.9,3290.2,-328.0,-9.06
+Milho_2a,ETo_HS,planalto,Planalto,426.7,456.8,73.1,3479.6,-319.8,-8.42
+Milho_2a,ETo_HS,realeza,Realeza,375.2,459.9,75.3,3452.4,-366.5,-9.6
+Milho_2a,ETo_HS,capanema,Capanema,276.0,465.2,74.4,3403.3,-352.3,-9.38

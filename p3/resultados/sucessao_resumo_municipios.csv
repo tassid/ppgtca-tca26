@@ -1,0 +1,11 @@
+﻿chave,municipio,alt_m,data_opt_soja,PA_soja_na_opt_soja,PA_milho_na_opt_soja,PA_total_na_opt_soja,geada_milho_na_opt_soja_pct,data_opt_sistema_geada,data_milho_na_opt_sis,PA_soja_na_opt_sis,PA_milho_na_opt_sis,PA_total_na_opt_sis,geada_milho_na_opt_sis_pct,ganho_antecipacao_kg_ha,data_segura_risco20,data_milho_segura,PA_total_segura_geada
+palmas,Palmas,1198.6,11/11,4365.8,184.2,4550.0,95.8,11/09,18/01,4158.3,3180.3,7338.6,25.0,2788.6,Inapta (<20%),-,
+clevelandia,Clevelândia,894.7,11/09,3994.8,3875.9,7870.8,4.2,11/09,18/01,3994.8,3875.9,7870.8,4.2,0.0,21/09,28/01,7264.3
+coronel_vivida,Coronel Vivida,735.8,11/10,3916.7,3464.2,7381.0,4.2,11/09,18/01,3897.7,4420.4,8318.2,0.0,937.2,11/09,18/01,8318.2
+pato_branco,Pato Branco,702.0,11/09,3626.7,4174.0,7800.7,0.0,11/09,18/01,3626.7,4174.0,7800.7,0.0,0.0,11/09,18/01,7800.7
+chopinzinho,Chopinzinho,648.8,01/11,4073.3,2016.2,6089.5,37.5,11/09,18/01,3933.6,4279.4,8213.1,0.0,2123.6,11/09,18/01,8213.1
+francisco_beltrao,Francisco Beltrão,584.0,21/11,3662.5,1781.7,5444.2,58.3,11/09,18/01,3541.9,4334.1,7876.0,0.0,2431.8,11/09,18/01,7876.0
+dois_vizinhos,Dois Vizinhos,545.0,01/11,3662.4,2327.2,5989.6,37.5,11/09,18/01,3601.4,3971.5,7572.9,0.0,1583.3,11/09,18/01,7572.9
+planalto,Planalto,426.7,11/11,3834.8,2748.5,6583.3,29.2,11/09,18/01,3425.8,4090.3,7516.1,0.0,932.8,11/09,18/01,7516.1
+realeza,Realeza,375.2,11/11,3701.1,2825.1,6526.2,25.0,11/09,18/01,3405.4,4226.7,7632.1,0.0,1105.9,11/09,18/01,7632.1
+capanema,Capanema,276.0,11/11,3654.0,2866.8,6520.8,25.0,01/10,07/02,3276.1,3936.8,7212.9,0.0,692.1,01/10,07/02,7212.9

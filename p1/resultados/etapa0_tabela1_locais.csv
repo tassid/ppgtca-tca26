@@ -1,0 +1,4 @@
+Município,UF,Estação de referência,Latitude (°),Longitude (°),Altitude do ponto (m),Período,N anos,Área (km²),Altitude média (m),Altitude mínima (m),Altitude máxima (m),Chuva anual CHIRPS (mm)
+Pato Branco,PR,IDR-Paraná (Pato Branco),-26.117,-52.683,702.0,2001 a 2025,25,540.05,709.09,476,927,1910.56
+Francisco Beltrão,PR,IDR-Paraná (Francisco Beltrão),-26.083,-53.067,584.0,2001 a 2025,25,718.95,656.21,468,957,1965.77
+Dois Vizinhos,PR,INMET A843,-25.699,-53.095,545.0,2001 a 2025,25,418.88,528.13,357,716,1908.79

@@ -1,0 +1,10 @@
+﻿tipo,codigo,descricao,areia_pct,silte_pct,argila_pct,MO_pct,CC_m3m3,PMP_m3m3,AD_mm_cm,CAD_soja_60cm_mm,CAD_milho_80cm_mm
+Representativo_Sudoeste,PTF_LVdf,Latossolo Vermelho Distroférrico (muito argiloso),12.0,23.0,65.0,3.5,0.4581,0.3716,0.866,52.0,69.3
+Representativo_Sudoeste,PTF_NV,Nitossolo Vermelho (argiloso),15.0,30.0,55.0,3.5,0.4334,0.3214,1.12,67.2,89.6
+Representativo_Sudoeste,PTF_CX,Cambissolo Háplico (franco-argiloso/siltoso),18.0,44.0,38.0,4.0,0.3862,0.2356,1.505,90.3,120.4
+Grade_Textural,PTF_ref,"Franco-arenoso (25% argila, 55% areia, 2,5% MO)",55.0,20.0,25.0,2.5,0.2754,0.1654,1.1,66.0,88.0
+Grade_Textural,PTF_ref,"Franco-argiloso (35% argila, 25% areia, 3,0% MO)",25.0,40.0,35.0,3.0,0.3662,0.2188,1.473,88.4,117.8
+Grade_Textural,PTF_ref,"Argiloso (50% argila, 15% areia, 3,0% MO)",15.0,35.0,50.0,3.0,0.421,0.2955,1.255,75.3,100.4
+Grade_Textural,PTF_ref,"Muito argiloso (70% argila, 10% areia, 3,0% MO)",10.0,20.0,70.0,3.0,0.4745,0.3978,0.767,46.0,61.4
+Grade_Textural,PTF_ref,"Muito argiloso + PD (65% argila, 12% areia, 4,5% MO)",12.0,23.0,65.0,4.5,0.4484,0.3695,0.789,47.3,63.1
+Grade_Textural,PTF_ref,"Siltoso/Cambissolo (30% argila, 15% areia, 4,0% MO)",15.0,55.0,30.0,4.0,0.3695,0.1943,1.752,105.1,140.2

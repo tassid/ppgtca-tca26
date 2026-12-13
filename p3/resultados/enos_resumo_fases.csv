@@ -1,0 +1,346 @@
+cultura,escopo,variavel,grupo,n,media,dp,cv_pct,mediana,iqr,p10,p90,tukey_cld,dunn_cld
+Soja,Regional_safras_n24,PA,El Niño,9,4174.62,559.78,13.41,4329.12,848.92,3512.11,4745.86,a,a
+Soja,Regional_safras_n24,PA,Neutro,6,3812.98,535.84,14.05,3799.3,576.7,3295.22,4344.41,a,a
+Soja,Regional_safras_n24,PA,La Niña,9,3314.98,1152.85,34.78,3618.55,1788.78,1984.65,4696.13,a,a
+Soja,Regional_safras_n24,EC,El Niño,9,0.8,0.12,14.91,0.83,0.2,0.67,0.91,a,a
+Soja,Regional_safras_n24,EC,Neutro,6,0.71,0.1,14.38,0.71,0.11,0.61,0.81,a,a
+Soja,Regional_safras_n24,EC,La Niña,9,0.62,0.23,36.68,0.67,0.36,0.36,0.89,a,a
+Soja,Regional_safras_n24,Chuva_ciclo,El Niño,9,773.57,137.96,17.83,744.52,148.77,603.43,917.45,a,a
+Soja,Regional_safras_n24,Chuva_ciclo,Neutro,6,703.67,91.39,12.99,716.16,115.77,598.72,796.14,a,a
+Soja,Regional_safras_n24,Chuva_ciclo,La Niña,9,648.86,161.85,24.94,621.48,139.42,515.16,901.49,a,a
+Soja,Regional_safras_n24,DEF_ciclo,El Niño,9,49.56,33.43,67.45,41.07,44.75,16.62,83.26,b,a
+Soja,Regional_safras_n24,DEF_ciclo,Neutro,6,76.82,29.69,38.65,75.79,29.99,46.6,108.08,ab,a
+Soja,Regional_safras_n24,DEF_ciclo,La Niña,9,113.34,73.59,64.93,92.44,98.05,24.02,199.41,a,a
+Soja,Regional_safras_n24,PPf,El Niño,9,5267.23,139.16,2.64,5285.01,131.56,5093.79,5388.66,a,a
+Soja,Regional_safras_n24,PPf,Neutro,6,5382.82,27.38,0.51,5379.56,24.9,5356.87,5412.04,a,a
+Soja,Regional_safras_n24,PPf,La Niña,9,5409.45,143.6,2.65,5419.4,167.44,5251.25,5600.44,a,a
+Soja,Regional_ciclos_ZARC,PA,El Niño,540,4174.62,776.02,18.59,4330.52,1139.7,3068.34,4994.97,a,a
+Soja,Regional_ciclos_ZARC,PA,Neutro,360,3812.98,846.55,22.2,3957.11,1370.23,2582.22,4850.94,b,b
+Soja,Regional_ciclos_ZARC,PA,La Niña,540,3314.98,1340.02,40.42,3462.68,2175.63,1398.39,5046.85,c,c
+Soja,Regional_ciclos_ZARC,EC,El Niño,540,0.8,0.16,19.93,0.85,0.24,0.57,0.96,a,a
+Soja,Regional_ciclos_ZARC,EC,Neutro,360,0.71,0.16,22.58,0.74,0.25,0.47,0.9,b,b
+Soja,Regional_ciclos_ZARC,EC,La Niña,540,0.62,0.26,41.94,0.64,0.44,0.25,0.95,c,c
+Soja,Regional_ciclos_ZARC,Chuva_ciclo,El Niño,540,773.57,175.97,22.75,769.35,236.08,562.18,999.59,a,a
+Soja,Regional_ciclos_ZARC,Chuva_ciclo,Neutro,360,703.67,129.6,18.42,708.9,176.28,523.65,856.51,b,b
+Soja,Regional_ciclos_ZARC,Chuva_ciclo,La Niña,540,648.86,185.36,28.57,621.85,238.43,437.57,906.71,c,c
+Soja,Regional_ciclos_ZARC,DEF_ciclo,El Niño,540,49.56,42.65,86.06,34.15,58.55,9.7,111.71,c,c
+Soja,Regional_ciclos_ZARC,DEF_ciclo,Neutro,360,76.82,43.29,56.35,69.9,70.8,24.69,136.03,b,b
+Soja,Regional_ciclos_ZARC,DEF_ciclo,La Niña,540,113.34,83.38,73.57,94.7,138.0,19.28,242.83,a,a
+Soja,Regional_ciclos_ZARC,PPf,El Niño,540,5267.23,179.09,3.4,5301.6,254.98,4998.6,5473.98,b,b
+Soja,Regional_ciclos_ZARC,PPf,Neutro,360,5382.82,133.35,2.48,5380.32,186.74,5212.1,5570.48,a,a
+Soja,Regional_ciclos_ZARC,PPf,La Niña,540,5409.45,186.08,3.44,5410.06,288.52,5167.78,5640.1,a,a
+Soja,Palmas,PA,El Niño,9,4518.66,381.98,8.45,4548.9,244.35,4188.95,4908.77,a,a
+Soja,Palmas,PA,Neutro,6,4264.92,505.88,11.86,4252.6,844.23,3744.49,4797.67,a,a
+Soja,Palmas,PA,La Niña,9,4083.47,671.33,16.44,4260.2,927.67,3318.42,4771.09,a,a
+Soja,Palmas,EC,El Niño,9,0.88,0.09,9.74,0.89,0.04,0.8,0.95,a,a
+Soja,Palmas,EC,Neutro,6,0.79,0.09,11.92,0.78,0.16,0.7,0.9,a,a
+Soja,Palmas,EC,La Niña,9,0.77,0.14,18.35,0.79,0.19,0.61,0.9,a,a
+Soja,Palmas,Chuva_ciclo,El Niño,9,775.57,150.32,19.38,762.23,249.42,614.51,968.07,a,a
+Soja,Palmas,Chuva_ciclo,Neutro,6,669.47,108.35,16.18,695.08,147.52,543.12,770.2,a,a
+Soja,Palmas,Chuva_ciclo,La Niña,9,652.83,115.24,17.65,652.07,145.83,551.98,765.46,a,a
+Soja,Palmas,DEF_ciclo,El Niño,9,24.65,21.95,89.06,17.87,13.55,8.46,44.21,a,a
+Soja,Palmas,DEF_ciclo,Neutro,6,45.56,19.95,43.78,52.23,30.42,20.9,63.53,a,a
+Soja,Palmas,DEF_ciclo,La Niña,9,52.23,34.5,66.06,42.38,39.7,24.5,89.26,a,a
+Soja,Clevelândia,PA,El Niño,9,4442.08,289.9,6.53,4402.65,407.96,4056.48,4734.42,a,a
+Soja,Clevelândia,PA,Neutro,6,3838.89,829.26,21.6,3947.79,937.66,2985.51,4583.38,ab,a
+Soja,Clevelândia,PA,La Niña,9,3478.04,1071.6,30.81,3613.6,1362.92,1983.34,4601.64,b,a
+Soja,Clevelândia,EC,El Niño,9,0.87,0.06,7.27,0.89,0.07,0.78,0.94,a,a
+Soja,Clevelândia,EC,Neutro,6,0.73,0.16,21.49,0.75,0.17,0.57,0.87,ab,a
+Soja,Clevelândia,EC,La Niña,9,0.66,0.22,32.68,0.69,0.28,0.36,0.9,b,a
+Soja,Clevelândia,Chuva_ciclo,El Niño,9,796.11,123.9,15.56,752.58,176.93,684.22,939.82,a,a
+Soja,Clevelândia,Chuva_ciclo,Neutro,6,692.75,130.42,18.83,713.75,166.62,543.38,821.12,a,a
+Soja,Clevelândia,Chuva_ciclo,La Niña,9,651.17,171.26,26.3,616.42,123.1,484.09,890.14,a,a
+Soja,Clevelândia,DEF_ciclo,El Niño,9,28.87,16.95,58.72,23.42,16.98,14.38,46.22,b,b
+Soja,Clevelândia,DEF_ciclo,Neutro,6,66.65,44.72,67.1,61.69,29.68,28.47,109.79,ab,ab
+Soja,Clevelândia,DEF_ciclo,La Niña,9,86.78,62.98,72.58,69.13,51.1,20.71,172.29,a,a
+Soja,Coronel Vivida,PA,El Niño,9,4338.05,465.07,10.72,4561.46,615.8,3775.77,4784.31,a,a
+Soja,Coronel Vivida,PA,Neutro,6,3934.56,679.57,17.27,3934.89,838.56,3203.61,4665.17,a,a
+Soja,Coronel Vivida,PA,La Niña,9,3397.65,1153.05,33.94,3460.23,1866.45,2165.23,4806.45,a,a
+Soja,Coronel Vivida,EC,El Niño,9,0.83,0.1,11.92,0.87,0.14,0.7,0.91,a,a
+Soja,Coronel Vivida,EC,Neutro,6,0.74,0.13,17.29,0.74,0.16,0.6,0.88,a,a
+Soja,Coronel Vivida,EC,La Niña,9,0.64,0.23,35.88,0.66,0.38,0.39,0.92,a,a
+Soja,Coronel Vivida,Chuva_ciclo,El Niño,9,790.47,145.93,18.46,737.48,246.63,643.14,934.8,a,a
+Soja,Coronel Vivida,Chuva_ciclo,Neutro,6,738.05,114.54,15.52,765.87,114.06,609.88,838.4,a,a
+Soja,Coronel Vivida,Chuva_ciclo,La Niña,9,655.04,182.67,27.89,610.02,165.7,501.95,909.07,a,a
+Soja,Coronel Vivida,DEF_ciclo,El Niño,9,39.02,27.43,70.29,28.48,22.92,17.19,73.97,b,a
+Soja,Coronel Vivida,DEF_ciclo,Neutro,6,65.91,35.95,54.54,60.46,48.27,30.56,106.72,ab,a
+Soja,Coronel Vivida,DEF_ciclo,La Niña,9,97.72,67.14,68.71,86.05,105.75,16.18,172.01,a,a
+Soja,Pato Branco,PA,El Niño,9,3942.02,787.15,19.97,4188.3,1320.26,3013.45,4861.58,a,a
+Soja,Pato Branco,PA,Neutro,6,3825.91,528.73,13.82,3755.23,143.08,3418.58,4303.92,a,a
+Soja,Pato Branco,PA,La Niña,9,3005.85,1227.91,40.85,3153.76,1849.14,1672.75,4508.82,a,a
+Soja,Pato Branco,EC,El Niño,9,0.75,0.16,21.6,0.79,0.3,0.56,0.93,a,a
+Soja,Pato Branco,EC,Neutro,6,0.72,0.1,13.89,0.7,0.04,0.64,0.81,a,a
+Soja,Pato Branco,EC,La Niña,9,0.56,0.24,42.76,0.59,0.38,0.3,0.86,a,a
+Soja,Pato Branco,Chuva_ciclo,El Niño,9,758.21,163.55,21.57,796.23,240.97,590.53,955.91,a,a
+Soja,Pato Branco,Chuva_ciclo,Neutro,6,722.93,89.35,12.36,694.58,53.79,656.2,818.01,a,a
+Soja,Pato Branco,Chuva_ciclo,La Niña,9,625.53,143.15,22.88,607.33,122.33,521.12,746.78,a,a
+Soja,Pato Branco,DEF_ciclo,El Niño,9,60.48,42.58,70.4,43.18,77.57,18.56,108.81,a,a
+Soja,Pato Branco,DEF_ciclo,Neutro,6,74.21,22.65,30.52,79.45,8.96,53.15,90.03,a,a
+Soja,Pato Branco,DEF_ciclo,La Niña,9,129.15,82.24,63.68,106.58,108.88,29.62,219.12,a,a
+Soja,Chopinzinho,PA,El Niño,9,4356.79,531.61,12.2,4499.99,795.83,3818.63,4861.75,a,a
+Soja,Chopinzinho,PA,Neutro,6,4045.26,640.74,15.84,4155.97,873.97,3354.51,4625.31,a,a
+Soja,Chopinzinho,PA,La Niña,9,3616.32,1004.03,27.76,3911.83,1561.61,2490.45,4700.69,a,a
+Soja,Chopinzinho,EC,El Niño,9,0.84,0.11,13.11,0.88,0.15,0.72,0.95,a,a
+Soja,Chopinzinho,EC,Neutro,6,0.77,0.13,16.39,0.79,0.17,0.63,0.89,a,a
+Soja,Chopinzinho,EC,La Niña,9,0.69,0.2,29.64,0.74,0.35,0.47,0.91,a,a
+Soja,Chopinzinho,Chuva_ciclo,El Niño,9,782.49,120.81,15.44,825.62,151.7,611.78,883.66,a,a
+Soja,Chopinzinho,Chuva_ciclo,Neutro,6,742.73,107.27,14.44,748.09,84.21,639.24,840.85,a,a
+Soja,Chopinzinho,Chuva_ciclo,La Niña,9,639.05,139.24,21.79,602.18,167.22,513.72,843.26,a,a
+Soja,Chopinzinho,DEF_ciclo,El Niño,9,34.63,28.34,81.84,26.2,27.82,10.97,66.89,a,a
+Soja,Chopinzinho,DEF_ciclo,Neutro,6,56.47,34.54,61.17,50.63,48.94,25.27,93.5,a,a
+Soja,Chopinzinho,DEF_ciclo,La Niña,9,80.88,53.44,66.08,56.93,82.17,20.03,137.29,a,a
+Soja,Francisco Beltrão,PA,El Niño,9,3888.88,871.57,22.41,4262.29,1684.52,2872.9,4830.53,a,a
+Soja,Francisco Beltrão,PA,Neutro,6,3868.61,679.03,17.55,3848.78,671.14,3216.89,4540.15,a,a
+Soja,Francisco Beltrão,PA,La Niña,9,3040.91,1344.74,44.22,2912.44,1881.92,1530.78,4697.51,a,a
+Soja,Francisco Beltrão,EC,El Niño,9,0.74,0.18,24.34,0.8,0.35,0.54,0.92,a,a
+Soja,Francisco Beltrão,EC,Neutro,6,0.72,0.13,18.03,0.71,0.13,0.59,0.85,a,a
+Soja,Francisco Beltrão,EC,La Niña,9,0.57,0.26,46.14,0.53,0.39,0.27,0.89,a,a
+Soja,Francisco Beltrão,Chuva_ciclo,El Niño,9,803.63,221.23,27.53,789.85,295.95,563.58,1041.47,a,a
+Soja,Francisco Beltrão,Chuva_ciclo,Neutro,6,764.39,68.94,9.02,749.97,61.7,704.84,838.35,a,a
+Soja,Francisco Beltrão,Chuva_ciclo,La Niña,9,642.92,186.15,28.95,613.37,155.5,473.16,911.03,a,a
+Soja,Francisco Beltrão,DEF_ciclo,El Niño,9,64.82,46.34,71.48,48.02,76.5,16.3,123.85,a,a
+Soja,Francisco Beltrão,DEF_ciclo,Neutro,6,79.02,34.67,43.88,80.09,40.26,44.33,112.65,a,a
+Soja,Francisco Beltrão,DEF_ciclo,La Niña,9,135.74,90.96,67.01,123.2,100.35,28.33,232.42,a,a
+Soja,Dois Vizinhos,PA,El Niño,9,3937.89,607.82,15.44,4085.63,957.64,3351.51,4563.03,a,a
+Soja,Dois Vizinhos,PA,Neutro,6,3698.34,512.18,13.85,3742.98,796.64,3136.86,4215.17,a,a
+Soja,Dois Vizinhos,PA,La Niña,9,3223.83,1307.51,40.56,3598.18,1757.74,1861.04,4882.76,a,a
+Soja,Dois Vizinhos,EC,El Niño,9,0.75,0.13,17.44,0.77,0.21,0.62,0.89,a,a
+Soja,Dois Vizinhos,EC,Neutro,6,0.69,0.1,14.29,0.7,0.15,0.58,0.79,a,a
+Soja,Dois Vizinhos,EC,La Niña,9,0.6,0.25,42.43,0.66,0.37,0.33,0.93,a,a
+Soja,Dois Vizinhos,Chuva_ciclo,El Niño,9,769.03,154.88,20.14,742.02,249.9,592.6,963.05,a,a
+Soja,Dois Vizinhos,Chuva_ciclo,Neutro,6,716.42,92.79,12.95,708.53,102.45,630.79,809.94,a,a
+Soja,Dois Vizinhos,Chuva_ciclo,La Niña,9,678.24,195.74,28.86,622.37,182.12,501.11,937.8,a,a
+Soja,Dois Vizinhos,DEF_ciclo,El Niño,9,61.26,37.2,60.72,51.72,51.37,20.79,95.23,a,a
+Soja,Dois Vizinhos,DEF_ciclo,Neutro,6,85.19,30.1,35.34,91.99,43.79,50.34,113.23,a,a
+Soja,Dois Vizinhos,DEF_ciclo,La Niña,9,123.74,91.62,74.05,98.07,107.33,23.68,221.03,a,a
+Soja,Planalto,PA,El Niño,9,4213.97,768.21,18.23,4449.76,856.4,3274.66,4856.87,a,a
+Soja,Planalto,PA,Neutro,6,3682.18,774.47,21.03,3702.28,1267.57,2875.77,4468.51,a,a
+Soja,Planalto,PA,La Niña,9,3118.01,1336.59,42.87,3293.22,2344.92,1612.66,4704.48,a,a
+Soja,Planalto,EC,El Niño,9,0.79,0.15,19.25,0.82,0.2,0.61,0.93,a,a
+Soja,Planalto,EC,Neutro,6,0.67,0.15,21.68,0.67,0.25,0.52,0.82,a,a
+Soja,Planalto,EC,La Niña,9,0.57,0.26,44.88,0.6,0.47,0.29,0.87,a,a
+Soja,Planalto,Chuva_ciclo,El Niño,9,790.56,163.51,20.68,794.17,169.17,623.32,959.62,a,a
+Soja,Planalto,Chuva_ciclo,Neutro,6,694.23,136.51,19.66,724.22,221.27,535.33,823.13,a,a
+Soja,Planalto,Chuva_ciclo,La Niña,9,665.14,197.02,29.62,590.58,245.93,486.7,883.21,a,a
+Soja,Planalto,DEF_ciclo,El Niño,9,54.98,44.19,80.38,45.9,57.58,14.91,94.65,b,a
+Soja,Planalto,DEF_ciclo,Neutro,6,91.1,43.17,47.38,91.83,68.58,46.92,134.53,ab,a
+Soja,Planalto,DEF_ciclo,La Niña,9,140.47,92.09,65.56,122.92,150.38,32.84,233.2,a,a
+Soja,Realeza,PA,El Niño,9,4088.87,830.09,20.3,4414.77,682.5,3078.68,4734.49,a,a
+Soja,Realeza,PA,Neutro,6,3554.07,840.86,23.66,3583.27,1222.13,2652.15,4426.8,a,a
+Soja,Realeza,PA,La Niña,9,3117.1,1383.35,44.38,3520.0,2449.44,1559.23,4805.59,a,a
+Soja,Realeza,EC,El Niño,9,0.76,0.16,20.98,0.82,0.17,0.57,0.91,a,a
+Soja,Realeza,EC,Neutro,6,0.65,0.16,24.11,0.65,0.23,0.48,0.81,a,a
+Soja,Realeza,EC,La Niña,9,0.57,0.26,46.35,0.63,0.49,0.27,0.89,a,a
+Soja,Realeza,Chuva_ciclo,El Niño,9,737.2,131.04,17.77,748.22,133.62,575.05,867.75,a,a
+Soja,Realeza,Chuva_ciclo,Neutro,6,669.86,149.18,22.27,703.24,229.16,499.26,807.08,a,a
+Soja,Realeza,Chuva_ciclo,La Niña,9,639.81,188.51,29.46,564.98,183.63,471.58,863.44,a,a
+Soja,Realeza,DEF_ciclo,El Niño,9,60.37,46.55,77.1,44.1,57.78,18.5,103.86,a,a
+Soja,Realeza,DEF_ciclo,Neutro,6,98.33,48.61,49.44,107.26,75.86,43.71,144.01,a,a
+Soja,Realeza,DEF_ciclo,La Niña,9,139.04,94.0,67.61,105.28,151.6,25.46,238.66,a,a
+Soja,Capanema,PA,El Niño,9,4019.0,812.54,20.22,3822.8,1130.82,3129.84,4890.37,a,a
+Soja,Capanema,PA,Neutro,6,3417.02,688.29,20.14,3309.55,1100.69,2721.99,4219.51,a,a
+Soja,Capanema,PA,La Niña,9,3068.59,1303.76,42.49,3320.33,2017.57,1647.27,4749.32,a,a
+Soja,Capanema,EC,El Niño,9,0.75,0.16,21.38,0.7,0.24,0.58,0.92,a,a
+Soja,Capanema,EC,Neutro,6,0.62,0.13,20.64,0.6,0.2,0.49,0.77,a,a
+Soja,Capanema,EC,La Niña,9,0.56,0.25,44.27,0.6,0.39,0.29,0.88,a,a
+Soja,Capanema,Chuva_ciclo,El Niño,9,732.4,170.3,23.25,742.02,239.98,521.05,920.93,a,a
+Soja,Capanema,Chuva_ciclo,Neutro,6,625.93,116.27,18.57,593.67,192.75,516.01,768.12,a,a
+Soja,Capanema,Chuva_ciclo,La Niña,9,638.87,195.43,30.59,575.65,167.07,490.86,873.77,a,a
+Soja,Capanema,DEF_ciclo,El Niño,9,66.5,47.24,71.04,81.68,70.5,16.56,105.39,b,a
+Soja,Capanema,DEF_ciclo,Neutro,6,105.81,37.92,35.84,105.82,60.47,65.36,146.26,ab,a
+Soja,Capanema,DEF_ciclo,La Niña,9,147.68,90.2,61.07,127.98,145.6,35.24,244.93,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,PA,El Niño,5,4455.93,679.83,15.26,4433.11,547.84,3874.59,5135.79,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,PA,Neutro,15,3849.48,1228.76,31.92,3847.28,2369.46,2372.77,5055.02,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,PA,La Niña,5,3402.48,1627.86,47.84,3668.62,1411.5,1712.04,4858.51,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,PA_ajust_geada,El Niño,5,4384.79,736.51,16.8,4433.11,719.47,3714.75,5116.56,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,PA_ajust_geada,Neutro,15,3693.8,1182.52,32.01,3814.33,2282.08,2269.19,4973.56,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,PA_ajust_geada,La Niña,5,3318.9,1616.68,48.71,3668.62,1583.31,1609.39,4770.95,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,EC,El Niño,5,0.77,0.09,11.61,0.78,0.1,0.68,0.86,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,EC,Neutro,15,0.67,0.22,33.59,0.63,0.42,0.41,0.89,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,EC,La Niña,5,0.62,0.31,49.53,0.68,0.24,0.3,0.88,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,Chuva_ciclo,El Niño,5,708.05,84.08,11.87,702.66,88.56,626.56,794.07,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,Chuva_ciclo,Neutro,15,596.02,139.81,23.46,563.61,163.62,442.3,815.26,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,Chuva_ciclo,La Niña,5,526.83,205.67,39.04,513.39,162.16,346.21,734.6,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,DEF_ciclo,El Niño,5,27.12,10.25,37.79,24.84,13.11,17.17,37.33,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,DEF_ciclo,Neutro,15,52.27,38.86,74.35,56.6,65.14,12.51,106.48,a,a
+Milho_2safra,Regional_safras_n25_FMA_MAM,DEF_ciclo,La Niña,5,65.73,58.88,89.58,45.46,44.42,20.63,127.96,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,PA,El Niño,9,4120.08,1042.06,25.29,4433.11,898.17,2616.44,5134.74,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,PA,Neutro,6,3915.66,1347.47,34.41,4165.95,2227.28,2403.15,5177.87,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,PA,La Niña,10,3645.95,1396.79,38.31,3758.95,1690.66,1829.75,5087.07,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,PA_ajust_geada,El Niño,9,3915.87,1019.86,26.04,4184.69,774.05,2486.22,4717.36,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,PA_ajust_geada,Neutro,6,3843.05,1311.23,34.12,4049.82,2161.02,2376.24,5103.09,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,PA_ajust_geada,La Niña,10,3562.44,1399.37,39.28,3741.48,1789.04,1736.13,5076.84,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,EC,El Niño,9,0.71,0.18,24.8,0.78,0.16,0.43,0.87,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,EC,Neutro,6,0.69,0.24,34.96,0.72,0.39,0.43,0.93,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,EC,La Niña,10,0.64,0.26,40.54,0.66,0.3,0.29,0.9,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,Chuva_ciclo,El Niño,9,652.66,137.93,21.13,660.5,200.43,505.97,825.38,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,Chuva_ciclo,Neutro,6,617.78,173.26,28.04,597.74,261.63,441.53,814.08,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,Chuva_ciclo,La Niña,10,553.41,151.16,27.31,561.88,126.14,389.37,712.82,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,DEF_ciclo,El Niño,9,43.16,36.92,85.53,24.84,14.67,16.1,101.67,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,DEF_ciclo,Neutro,6,44.13,33.72,76.41,38.3,51.66,12.64,81.44,a,a
+Milho_2safra,Regional_safras_n25_DJF_ant,DEF_ciclo,La Niña,10,59.5,48.58,81.65,52.04,54.79,13.37,116.88,a,a
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,PA,El Niño,300,4455.93,1325.76,29.75,4433.1,1955.41,2608.91,6177.05,a,a
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,PA,Neutro,900,3849.48,1786.23,46.4,4268.02,2407.05,958.36,5960.25,b,b
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,PA,La Niña,300,3402.48,1785.4,52.47,3810.7,2736.62,495.48,5484.2,c,c
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,PA_ajust_geada,El Niño,300,4384.79,1450.54,33.08,4433.1,2073.23,2408.75,6177.05,a,a
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,PA_ajust_geada,Neutro,900,3693.8,1920.21,51.98,4209.83,2921.22,567.76,5960.25,b,b
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,PA_ajust_geada,La Niña,300,3318.9,1851.33,55.78,3759.61,2871.29,369.58,5484.2,c,c
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,EC,El Niño,300,0.77,0.17,21.89,0.82,0.26,0.52,0.96,a,a
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,EC,Neutro,900,0.67,0.3,45.2,0.78,0.45,0.15,0.95,b,b
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,EC,La Niña,300,0.62,0.32,51.76,0.72,0.56,0.07,0.96,c,c
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,Chuva_ciclo,El Niño,300,708.05,119.1,16.82,687.05,174.58,557.97,867.44,a,a
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,Chuva_ciclo,Neutro,900,596.02,162.83,27.32,570.25,235.7,397.78,830.52,b,b
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,Chuva_ciclo,La Niña,300,526.83,208.9,39.65,494.35,285.4,277.36,854.85,c,c
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,DEF_ciclo,El Niño,300,27.12,14.45,53.27,24.75,21.43,9.39,47.4,c,c
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,DEF_ciclo,Neutro,900,52.27,47.84,91.54,33.8,67.48,8.99,127.68,b,b
+Milho_2safra,Regional_ciclos_ZARC_FMA_MAM,DEF_ciclo,La Niña,300,65.73,61.35,93.34,41.35,68.3,9.65,173.91,a,a
+Milho_2safra,Palmas,PA,El Niño,5,3896.94,533.67,13.69,4024.57,426.2,3343.37,4371.89,a,a
+Milho_2safra,Palmas,PA,Neutro,15,3369.17,801.32,23.78,3504.8,1090.23,2361.22,4391.23,a,a
+Milho_2safra,Palmas,PA,La Niña,5,3116.68,924.44,29.66,3182.44,344.86,2233.05,3885.37,a,a
+Milho_2safra,Palmas,PA_ajust_geada,El Niño,5,3412.13,1071.79,31.41,4024.57,1129.87,2221.99,4179.56,a,a
+Milho_2safra,Palmas,PA_ajust_geada,Neutro,15,2414.42,1012.47,41.93,2538.95,1571.32,1333.16,3852.84,a,a
+Milho_2safra,Palmas,PA_ajust_geada,La Niña,5,2586.82,752.73,29.1,3079.67,1049.25,1735.8,3133.54,a,a
+Milho_2safra,Palmas,EC,El Niño,5,0.86,0.06,7.43,0.87,0.07,0.79,0.91,a,a
+Milho_2safra,Palmas,EC,Neutro,15,0.76,0.18,23.67,0.74,0.26,0.51,0.97,a,a
+Milho_2safra,Palmas,EC,La Niña,5,0.74,0.25,33.4,0.76,0.11,0.5,0.93,a,a
+Milho_2safra,Palmas,Chuva_ciclo,El Niño,5,703.0,146.21,20.8,665.13,130.67,588.73,856.73,a,a
+Milho_2safra,Palmas,Chuva_ciclo,Neutro,15,557.75,162.39,29.12,486.78,236.98,419.28,775.35,a,a
+Milho_2safra,Palmas,Chuva_ciclo,La Niña,5,540.11,182.07,33.71,529.05,186.08,369.75,727.74,a,a
+Milho_2safra,Palmas,DEF_ciclo,El Niño,5,13.23,5.55,41.97,11.38,9.03,8.33,19.35,a,a
+Milho_2safra,Palmas,DEF_ciclo,Neutro,15,31.45,24.55,78.07,29.25,40.04,4.01,65.45,a,a
+Milho_2safra,Palmas,DEF_ciclo,La Niña,5,35.5,35.75,100.7,28.52,19.65,9.85,70.79,a,a
+Milho_2safra,Clevelândia,PA,El Niño,5,4347.72,612.14,14.08,4344.09,556.69,3739.1,4943.47,a,a
+Milho_2safra,Clevelândia,PA,Neutro,15,3690.12,1014.14,27.48,3807.01,1641.29,2402.92,4751.32,a,a
+Milho_2safra,Clevelândia,PA,La Niña,5,3404.96,1563.29,45.91,3661.55,523.77,1901.65,4555.97,a,a
+Milho_2safra,Clevelândia,PA_ajust_geada,El Niño,5,4121.2,876.12,21.26,4344.09,1169.94,3182.17,4943.47,a,a
+Milho_2safra,Clevelândia,PA_ajust_geada,Neutro,15,3492.93,1049.64,30.05,3404.72,1488.27,2129.17,4751.32,a,a
+Milho_2safra,Clevelândia,PA_ajust_geada,La Niña,5,3237.59,1529.08,47.23,3638.96,826.14,1678.32,4453.58,a,a
+Milho_2safra,Clevelândia,EC,El Niño,5,0.84,0.09,10.44,0.87,0.04,0.76,0.92,a,a
+Milho_2safra,Clevelândia,EC,Neutro,15,0.72,0.2,28.46,0.74,0.37,0.47,0.95,a,a
+Milho_2safra,Clevelândia,EC,La Niña,5,0.69,0.33,47.68,0.77,0.16,0.36,0.93,a,a
+Milho_2safra,Clevelândia,Chuva_ciclo,El Niño,5,730.57,86.6,11.85,727.73,88.98,645.02,817.51,a,a
+Milho_2safra,Clevelândia,Chuva_ciclo,Neutro,15,590.65,157.9,26.73,534.98,197.57,447.54,817.51,a,a
+Milho_2safra,Clevelândia,Chuva_ciclo,La Niña,5,585.43,243.93,41.67,636.93,306.38,334.47,821.69,a,a
+Milho_2safra,Clevelândia,DEF_ciclo,El Niño,5,15.84,7.91,49.94,13.27,4.77,9.36,24.03,a,a
+Milho_2safra,Clevelândia,DEF_ciclo,Neutro,15,39.5,30.94,78.33,35.13,50.01,8.35,80.5,a,a
+Milho_2safra,Clevelândia,DEF_ciclo,La Niña,5,50.09,61.11,122.01,26.95,24.27,12.85,110.34,a,a
+Milho_2safra,Coronel Vivida,PA,El Niño,5,4693.9,659.48,14.05,4513.29,739.57,4154.11,5404.18,a,a
+Milho_2safra,Coronel Vivida,PA,Neutro,15,4047.41,1113.53,27.51,4134.74,1698.17,2428.31,5187.36,a,a
+Milho_2safra,Coronel Vivida,PA,La Niña,5,3755.39,1614.22,42.98,4409.81,957.56,2062.82,4956.65,a,a
+Milho_2safra,Coronel Vivida,PA_ajust_geada,El Niño,5,4693.9,659.48,14.05,4513.29,739.57,4154.11,5404.18,a,a
+Milho_2safra,Coronel Vivida,PA_ajust_geada,Neutro,15,3997.38,1070.62,26.78,4134.74,1629.5,2428.31,5059.93,a,a
+Milho_2safra,Coronel Vivida,PA_ajust_geada,La Niña,5,3755.39,1614.22,42.98,4409.81,957.56,2062.82,4956.65,a,a
+Milho_2safra,Coronel Vivida,EC,El Niño,5,0.81,0.09,10.55,0.81,0.12,0.73,0.9,a,a
+Milho_2safra,Coronel Vivida,EC,Neutro,15,0.7,0.21,29.68,0.68,0.35,0.42,0.91,a,a
+Milho_2safra,Coronel Vivida,EC,La Niña,5,0.67,0.3,44.89,0.77,0.11,0.37,0.9,a,a
+Milho_2safra,Coronel Vivida,Chuva_ciclo,El Niño,5,729.03,75.67,10.38,690.27,50.2,679.5,809.09,a,a
+Milho_2safra,Coronel Vivida,Chuva_ciclo,Neutro,15,587.44,155.58,26.48,520.1,203.49,447.8,797.4,a,a
+Milho_2safra,Coronel Vivida,Chuva_ciclo,La Niña,5,566.31,229.19,40.47,604.42,296.97,333.64,792.26,a,a
+Milho_2safra,Coronel Vivida,DEF_ciclo,El Niño,5,21.28,9.39,44.13,21.1,11.03,11.68,30.31,a,a
+Milho_2safra,Coronel Vivida,DEF_ciclo,Neutro,15,45.6,34.9,76.53,46.33,55.7,9.27,96.77,a,a
+Milho_2safra,Coronel Vivida,DEF_ciclo,La Niña,5,52.9,52.82,99.84,39.08,9.1,18.5,102.79,a,a
+Milho_2safra,Pato Branco,PA,El Niño,5,4182.08,779.71,18.64,3921.8,338.4,3626.95,4970.09,a,a
+Milho_2safra,Pato Branco,PA,Neutro,15,3902.98,1221.46,31.3,4184.77,1936.31,2251.92,5236.37,a,a
+Milho_2safra,Pato Branco,PA,La Niña,5,3195.76,1798.44,56.28,3429.64,1105.15,1390.18,4730.03,a,a
+Milho_2safra,Pato Branco,PA_ajust_geada,El Niño,5,4182.08,779.71,18.64,3921.8,338.4,3626.95,4970.09,a,a
+Milho_2safra,Pato Branco,PA_ajust_geada,Neutro,15,3847.58,1188.72,30.9,4184.77,1651.05,2251.92,5217.36,a,a
+Milho_2safra,Pato Branco,PA_ajust_geada,La Niña,5,3195.76,1798.44,56.28,3429.64,1105.15,1390.18,4730.03,a,a
+Milho_2safra,Pato Branco,EC,El Niño,5,0.7,0.11,15.2,0.66,0.08,0.61,0.81,a,a
+Milho_2safra,Pato Branco,EC,Neutro,15,0.65,0.22,33.34,0.68,0.36,0.39,0.88,a,a
+Milho_2safra,Pato Branco,EC,La Niña,5,0.57,0.33,57.66,0.59,0.12,0.26,0.85,a,a
+Milho_2safra,Pato Branco,Chuva_ciclo,El Niño,5,715.59,108.43,15.15,696.28,178.7,610.48,830.39,a,a
+Milho_2safra,Pato Branco,Chuva_ciclo,Neutro,15,576.86,153.06,26.53,521.7,170.35,448.86,802.22,a,a
+Milho_2safra,Pato Branco,Chuva_ciclo,La Niña,5,549.74,232.34,42.26,563.75,255.05,327.23,783.78,a,a
+Milho_2safra,Pato Branco,DEF_ciclo,El Niño,5,37.08,11.42,30.8,42.77,9.98,24.61,45.69,a,a
+Milho_2safra,Pato Branco,DEF_ciclo,Neutro,15,55.07,40.38,73.32,41.48,55.06,17.23,114.92,a,a
+Milho_2safra,Pato Branco,DEF_ciclo,La Niña,5,75.52,71.81,95.09,59.22,18.07,26.85,143.95,a,a
+Milho_2safra,Chopinzinho,PA,El Niño,5,4575.05,712.62,15.58,4360.6,993.9,3963.44,5357.42,a,a
+Milho_2safra,Chopinzinho,PA,Neutro,15,3969.28,987.71,24.88,4278.44,1699.56,2607.59,5013.46,a,a
+Milho_2safra,Chopinzinho,PA,La Niña,5,3265.63,1593.78,48.8,3624.47,1844.12,1572.74,4752.19,a,a
+Milho_2safra,Chopinzinho,PA_ajust_geada,El Niño,5,4575.05,712.62,15.58,4360.6,993.9,3963.44,5357.42,a,a
+Milho_2safra,Chopinzinho,PA_ajust_geada,Neutro,15,3870.98,929.09,24.0,4022.08,1551.05,2607.59,4868.61,a,a
+Milho_2safra,Chopinzinho,PA_ajust_geada,La Niña,5,3265.63,1593.78,48.8,3624.47,1844.12,1572.74,4752.19,a,a
+Milho_2safra,Chopinzinho,EC,El Niño,5,0.83,0.1,11.96,0.79,0.18,0.73,0.93,a,a
+Milho_2safra,Chopinzinho,EC,Neutro,15,0.71,0.2,27.55,0.73,0.34,0.46,0.91,a,a
+Milho_2safra,Chopinzinho,EC,La Niña,5,0.61,0.31,50.97,0.68,0.34,0.28,0.89,a,a
+Milho_2safra,Chopinzinho,Chuva_ciclo,El Niño,5,713.73,73.27,10.27,701.48,101.12,643.8,791.81,a,a
+Milho_2safra,Chopinzinho,Chuva_ciclo,Neutro,15,579.19,151.34,26.13,524.22,219.44,419.45,800.25,a,a
+Milho_2safra,Chopinzinho,Chuva_ciclo,La Niña,5,501.35,204.98,40.89,496.95,128.73,329.29,701.56,a,a
+Milho_2safra,Chopinzinho,DEF_ciclo,El Niño,5,18.54,10.27,55.42,21.18,15.97,7.85,28.42,a,a
+Milho_2safra,Chopinzinho,DEF_ciclo,Neutro,15,40.94,30.76,75.12,43.4,47.87,9.5,86.17,a,a
+Milho_2safra,Chopinzinho,DEF_ciclo,La Niña,5,60.32,51.85,85.97,44.82,50.82,16.92,116.08,a,a
+Milho_2safra,Francisco Beltrão,PA,El Niño,5,4418.72,886.8,20.07,4398.86,519.47,3613.4,5280.24,a,a
+Milho_2safra,Francisco Beltrão,PA,Neutro,15,3872.56,1250.81,32.3,3880.86,1959.62,2159.29,5269.97,a,a
+Milho_2safra,Francisco Beltrão,PA,La Niña,5,3309.1,1945.28,58.79,4132.61,1814.42,1190.86,4836.76,a,a
+Milho_2safra,Francisco Beltrão,PA_ajust_geada,El Niño,5,4418.72,886.8,20.07,4398.86,519.47,3613.4,5280.24,a,a
+Milho_2safra,Francisco Beltrão,PA_ajust_geada,Neutro,15,3816.25,1260.86,33.04,3843.45,1959.62,2132.75,5269.97,a,a
+Milho_2safra,Francisco Beltrão,PA_ajust_geada,La Niña,5,3239.4,1981.03,61.15,4132.61,2162.94,1051.45,4836.76,a,a
+Milho_2safra,Francisco Beltrão,EC,El Niño,5,0.74,0.13,17.09,0.75,0.08,0.61,0.85,a,a
+Milho_2safra,Francisco Beltrão,EC,Neutro,15,0.65,0.23,34.98,0.64,0.37,0.34,0.9,a,a
+Milho_2safra,Francisco Beltrão,EC,La Niña,5,0.59,0.35,60.44,0.74,0.31,0.2,0.87,a,a
+Milho_2safra,Francisco Beltrão,Chuva_ciclo,El Niño,5,760.58,104.49,13.74,766.32,62.32,658.5,855.86,a,a
+Milho_2safra,Francisco Beltrão,Chuva_ciclo,Neutro,15,631.08,131.36,20.81,600.47,144.83,463.84,830.26,ab,ab
+Milho_2safra,Francisco Beltrão,Chuva_ciclo,La Niña,5,512.22,174.06,33.98,519.45,72.7,354.11,673.73,b,b
+Milho_2safra,Francisco Beltrão,DEF_ciclo,El Niño,5,32.14,14.79,46.01,33.32,6.48,18.53,45.76,a,a
+Milho_2safra,Francisco Beltrão,DEF_ciclo,Neutro,15,55.77,39.73,71.24,46.42,68.72,16.5,112.4,a,a
+Milho_2safra,Francisco Beltrão,DEF_ciclo,La Niña,5,74.12,78.63,106.08,37.38,46.15,22.91,155.94,a,a
+Milho_2safra,Dois Vizinhos,PA,El Niño,5,4287.82,926.99,21.62,3890.15,371.57,3739.88,5208.06,a,a
+Milho_2safra,Dois Vizinhos,PA,Neutro,15,3933.32,1338.71,34.04,3927.67,2177.4,2142.42,5406.37,a,a
+Milho_2safra,Dois Vizinhos,PA,La Niña,5,3242.52,1728.48,53.31,3849.99,1226.09,1429.91,4687.64,a,a
+Milho_2safra,Dois Vizinhos,PA_ajust_geada,El Niño,5,4287.82,926.99,21.62,3890.15,371.57,3739.88,5208.06,a,a
+Milho_2safra,Dois Vizinhos,PA_ajust_geada,Neutro,15,3872.98,1321.2,34.11,3927.67,2177.4,2142.42,5406.37,a,a
+Milho_2safra,Dois Vizinhos,PA_ajust_geada,La Niña,5,3173.7,1765.08,55.62,3849.99,1570.22,1292.26,4687.64,a,a
+Milho_2safra,Dois Vizinhos,EC,El Niño,5,0.71,0.12,16.9,0.66,0.06,0.64,0.83,a,a
+Milho_2safra,Dois Vizinhos,EC,Neutro,15,0.66,0.24,36.41,0.65,0.37,0.33,0.93,a,a
+Milho_2safra,Dois Vizinhos,EC,La Niña,5,0.57,0.32,55.75,0.66,0.23,0.24,0.84,a,a
+Milho_2safra,Dois Vizinhos,Chuva_ciclo,El Niño,5,658.62,84.1,12.77,610.27,99.58,594.26,752.87,a,a
+Milho_2safra,Dois Vizinhos,Chuva_ciclo,Neutro,15,613.96,144.27,23.5,623.88,140.0,424.08,807.48,a,a
+Milho_2safra,Dois Vizinhos,Chuva_ciclo,La Niña,5,506.35,242.66,47.92,437.2,85.47,332.63,746.62,a,a
+Milho_2safra,Dois Vizinhos,DEF_ciclo,El Niño,5,36.67,13.09,35.69,43.15,6.57,23.3,44.51,a,a
+Milho_2safra,Dois Vizinhos,DEF_ciclo,Neutro,15,55.25,43.33,78.42,46.67,61.76,12.46,111.45,a,a
+Milho_2safra,Dois Vizinhos,DEF_ciclo,La Niña,5,79.14,73.65,93.06,47.47,36.62,29.3,155.07,a,a
+Milho_2safra,Planalto,PA,El Niño,5,4783.87,773.84,16.18,4857.6,817.03,4024.78,5552.12,a,a
+Milho_2safra,Planalto,PA,Neutro,15,3948.59,1672.16,42.35,4204.2,2548.41,1623.91,5536.47,a,a
+Milho_2safra,Planalto,PA,La Niña,5,3461.74,1937.91,55.98,3735.58,3209.72,1462.24,5386.28,a,a
+Milho_2safra,Planalto,PA_ajust_geada,El Niño,5,4783.87,773.84,16.18,4857.6,817.03,4024.78,5552.12,a,a
+Milho_2safra,Planalto,PA_ajust_geada,Neutro,15,3920.74,1651.12,42.11,4204.2,2548.41,1623.91,5536.47,a,a
+Milho_2safra,Planalto,PA_ajust_geada,La Niña,5,3461.74,1937.91,55.98,3735.58,3209.72,1462.24,5386.28,a,a
+Milho_2safra,Planalto,EC,El Niño,5,0.77,0.11,14.98,0.83,0.16,0.64,0.86,a,a
+Milho_2safra,Planalto,EC,Neutro,15,0.63,0.28,44.48,0.61,0.43,0.25,0.91,a,a
+Milho_2safra,Planalto,EC,La Niña,5,0.56,0.33,58.34,0.63,0.5,0.22,0.88,a,a
+Milho_2safra,Planalto,Chuva_ciclo,El Niño,5,731.42,140.31,19.18,671.15,174.52,614.09,887.04,a,a
+Milho_2safra,Planalto,Chuva_ciclo,Neutro,15,630.74,142.46,22.59,621.0,210.26,492.7,815.09,a,a
+Milho_2safra,Planalto,Chuva_ciclo,La Niña,5,516.12,209.39,40.57,463.28,141.35,361.11,730.02,a,a
+Milho_2safra,Planalto,DEF_ciclo,El Niño,5,29.57,14.61,49.41,21.62,16.97,17.94,45.85,a,a
+Milho_2safra,Planalto,DEF_ciclo,Neutro,15,62.57,49.89,79.73,65.15,80.56,10.12,130.28,a,a
+Milho_2safra,Planalto,DEF_ciclo,La Niña,5,77.31,59.7,77.22,62.0,96.35,21.03,141.49,a,a
+Milho_2safra,Realeza,PA,El Niño,5,4721.13,725.55,15.37,4759.24,719.6,4025.52,5446.88,a,a
+Milho_2safra,Realeza,PA,Neutro,15,3891.3,1774.88,45.61,4190.19,2581.46,1531.43,5566.08,a,a
+Milho_2safra,Realeza,PA,La Niña,5,3892.1,1714.68,44.06,4035.85,1200.07,2169.73,5401.54,a,a
+Milho_2safra,Realeza,PA_ajust_geada,El Niño,5,4721.13,725.55,15.37,4759.24,719.6,4025.52,5446.88,a,a
+Milho_2safra,Realeza,PA_ajust_geada,Neutro,15,3862.94,1750.82,45.32,4190.19,2528.59,1531.43,5518.16,a,a
+Milho_2safra,Realeza,PA_ajust_geada,La Niña,5,3892.1,1714.68,44.06,4035.85,1200.07,2169.73,5401.54,a,a
+Milho_2safra,Realeza,EC,El Niño,5,0.75,0.11,14.14,0.8,0.15,0.63,0.84,a,a
+Milho_2safra,Realeza,EC,Neutro,15,0.61,0.29,47.68,0.62,0.42,0.21,0.9,a,a
+Milho_2safra,Realeza,EC,La Niña,5,0.62,0.29,46.76,0.67,0.19,0.33,0.88,a,a
+Milho_2safra,Realeza,Chuva_ciclo,El Niño,5,670.04,102.57,15.31,626.47,132.97,586.41,784.1,a,a
+Milho_2safra,Realeza,Chuva_ciclo,Neutro,15,595.16,151.39,25.44,593.6,211.58,430.23,791.74,a,a
+Milho_2safra,Realeza,Chuva_ciclo,La Niña,5,502.92,188.49,37.48,472.75,85.85,359.86,687.67,a,a
+Milho_2safra,Realeza,DEF_ciclo,El Niño,5,31.59,13.65,43.21,24.95,16.18,20.27,46.7,a,a
+Milho_2safra,Realeza,DEF_ciclo,Neutro,15,66.05,54.63,82.71,65.58,77.08,12.52,146.3,a,a
+Milho_2safra,Realeza,DEF_ciclo,La Niña,5,67.59,55.85,82.64,54.25,44.02,21.78,125.98,a,a
+Milho_2safra,Capanema,PA,El Niño,5,4652.04,696.54,14.97,4468.99,743.36,4010.34,5388.43,a,a
+Milho_2safra,Capanema,PA,Neutro,15,3870.06,1845.44,47.69,4220.64,3356.66,1398.92,5661.71,a,a
+Milho_2safra,Capanema,PA,La Niña,5,3380.88,2132.65,63.08,4041.9,3306.83,1140.19,5392.63,a,a
+Milho_2safra,Capanema,PA_ajust_geada,El Niño,5,4652.04,696.54,14.97,4468.99,743.36,4010.34,5388.43,a,a
+Milho_2safra,Capanema,PA_ajust_geada,Neutro,15,3841.79,1818.34,47.33,4220.64,3265.8,1398.92,5578.6,a,a
+Milho_2safra,Capanema,PA_ajust_geada,La Niña,5,3380.88,2132.65,63.08,4041.9,3306.83,1140.19,5392.63,a,a
+Milho_2safra,Capanema,EC,El Niño,5,0.73,0.1,14.12,0.75,0.14,0.62,0.82,a,a
+Milho_2safra,Capanema,EC,Neutro,15,0.6,0.3,49.71,0.6,0.55,0.22,0.89,a,a
+Milho_2safra,Capanema,EC,La Niña,5,0.54,0.35,64.76,0.67,0.5,0.17,0.86,a,a
+Milho_2safra,Capanema,Chuva_ciclo,El Niño,5,667.9,166.39,24.91,631.87,219.85,507.14,841.39,a,a
+Milho_2safra,Capanema,Chuva_ciclo,Neutro,15,597.41,148.4,24.84,589.42,197.24,433.81,800.39,a,a
+Milho_2safra,Capanema,Chuva_ciclo,La Niña,5,487.73,193.29,39.63,408.87,71.68,358.56,682.92,a,a
+Milho_2safra,Capanema,DEF_ciclo,El Niño,5,35.23,14.72,41.78,32.15,14.82,22.82,50.82,a,a
+Milho_2safra,Capanema,DEF_ciclo,Neutro,15,70.45,57.12,81.07,69.38,98.38,13.28,146.5,a,a
+Milho_2safra,Capanema,DEF_ciclo,La Niña,5,84.77,67.73,79.89,55.75,107.08,24.6,158.59,a,a

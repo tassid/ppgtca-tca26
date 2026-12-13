@@ -1,0 +1,721 @@
+municipio,fonte,decendio,dias,P_mm,ETo_PM_mm,ETo_mm_dia
+Pato Branco,Xavier,1,10,61.05,45.47,4.55
+Pato Branco,Xavier,2,10,62.96,45.4,4.54
+Pato Branco,Xavier,3,11,55.83,50.56,4.6
+Pato Branco,Xavier,4,10,43.29,46.75,4.68
+Pato Branco,Xavier,5,10,55.09,41.33,4.13
+Pato Branco,Xavier,6,8,49.03,33.16,4.15
+Pato Branco,Xavier,7,10,58.24,41.8,4.18
+Pato Branco,Xavier,8,10,50.61,37.84,3.78
+Pato Branco,Xavier,9,11,43.85,38.94,3.54
+Pato Branco,Xavier,10,10,32.45,32.98,3.3
+Pato Branco,Xavier,11,10,36.03,30.48,3.05
+Pato Branco,Xavier,12,10,65.03,25.9,2.59
+Pato Branco,Xavier,13,10,39.02,22.59,2.26
+Pato Branco,Xavier,14,10,56.82,19.84,1.98
+Pato Branco,Xavier,15,11,75.27,19.1,1.74
+Pato Branco,Xavier,16,10,47.82,17.06,1.71
+Pato Branco,Xavier,17,10,48.64,18.35,1.84
+Pato Branco,Xavier,18,10,48.25,16.96,1.7
+Pato Branco,Xavier,19,10,32.59,19.17,1.92
+Pato Branco,Xavier,20,10,42.95,20.04,2.0
+Pato Branco,Xavier,21,11,38.03,23.98,2.18
+Pato Branco,Xavier,22,10,25.95,25.84,2.58
+Pato Branco,Xavier,23,10,38.21,27.89,2.79
+Pato Branco,Xavier,24,11,32.3,34.71,3.16
+Pato Branco,Xavier,25,10,37.45,33.73,3.37
+Pato Branco,Xavier,26,10,46.53,33.85,3.39
+Pato Branco,Xavier,27,10,48.54,34.76,3.48
+Pato Branco,Xavier,28,10,72.44,37.08,3.71
+Pato Branco,Xavier,29,10,75.69,37.89,3.79
+Pato Branco,Xavier,30,11,79.4,43.87,3.99
+Pato Branco,Xavier,31,10,59.5,43.89,4.39
+Pato Branco,Xavier,32,10,55.32,46.29,4.63
+Pato Branco,Xavier,33,10,53.55,46.99,4.7
+Pato Branco,Xavier,34,10,57.75,45.99,4.6
+Pato Branco,Xavier,35,10,53.62,47.17,4.72
+Pato Branco,Xavier,36,11,56.36,49.96,4.54
+Pato Branco,POWER,1,10,55.18,44.75,4.47
+Pato Branco,POWER,2,10,51.26,44.44,4.44
+Pato Branco,POWER,3,11,53.09,49.04,4.46
+Pato Branco,POWER,4,10,42.06,45.26,4.53
+Pato Branco,POWER,5,10,57.2,39.81,3.98
+Pato Branco,POWER,6,8,39.26,31.96,4.0
+Pato Branco,POWER,7,10,42.19,39.49,3.95
+Pato Branco,POWER,8,10,50.3,35.77,3.58
+Pato Branco,POWER,9,11,43.29,36.35,3.3
+Pato Branco,POWER,10,10,33.79,30.3,3.03
+Pato Branco,POWER,11,10,36.68,27.49,2.75
+Pato Branco,POWER,12,10,53.33,23.6,2.36
+Pato Branco,POWER,13,10,33.49,20.22,2.02
+Pato Branco,POWER,14,10,60.23,17.47,1.75
+Pato Branco,POWER,15,11,59.58,16.6,1.51
+Pato Branco,POWER,16,10,41.4,14.32,1.43
+Pato Branco,POWER,17,10,43.21,14.13,1.41
+Pato Branco,POWER,18,10,40.88,13.69,1.37
+Pato Branco,POWER,19,10,26.26,14.58,1.46
+Pato Branco,POWER,20,10,38.22,15.46,1.55
+Pato Branco,POWER,21,11,35.31,18.93,1.72
+Pato Branco,POWER,22,10,20.78,20.16,2.02
+Pato Branco,POWER,23,10,37.74,22.26,2.23
+Pato Branco,POWER,24,11,30.24,26.92,2.45
+Pato Branco,POWER,25,10,33.68,27.67,2.77
+Pato Branco,POWER,26,10,41.55,28.22,2.82
+Pato Branco,POWER,27,10,47.46,30.41,3.04
+Pato Branco,POWER,28,10,63.12,32.52,3.25
+Pato Branco,POWER,29,10,63.68,34.6,3.46
+Pato Branco,POWER,30,11,81.75,40.91,3.72
+Pato Branco,POWER,31,10,57.06,40.58,4.06
+Pato Branco,POWER,32,10,50.6,43.22,4.32
+Pato Branco,POWER,33,10,51.18,44.59,4.46
+Pato Branco,POWER,34,10,53.87,44.33,4.43
+Pato Branco,POWER,35,10,55.53,45.83,4.58
+Pato Branco,POWER,36,11,62.4,48.96,4.45
+Francisco Beltrão,Xavier,1,10,61.5,46.59,4.66
+Francisco Beltrão,Xavier,2,10,72.24,45.98,4.6
+Francisco Beltrão,Xavier,3,11,63.17,51.82,4.71
+Francisco Beltrão,Xavier,4,10,43.47,47.33,4.73
+Francisco Beltrão,Xavier,5,10,56.28,41.89,4.19
+Francisco Beltrão,Xavier,6,8,49.56,33.67,4.21
+Francisco Beltrão,Xavier,7,10,42.92,42.31,4.23
+Francisco Beltrão,Xavier,8,10,54.66,38.16,3.82
+Francisco Beltrão,Xavier,9,11,51.81,39.35,3.58
+Francisco Beltrão,Xavier,10,10,41.24,33.49,3.35
+Francisco Beltrão,Xavier,11,10,41.56,30.93,3.09
+Francisco Beltrão,Xavier,12,10,73.6,26.13,2.61
+Francisco Beltrão,Xavier,13,10,49.68,22.81,2.28
+Francisco Beltrão,Xavier,14,10,66.84,20.01,2.0
+Francisco Beltrão,Xavier,15,11,79.16,19.23,1.75
+Francisco Beltrão,Xavier,16,10,47.24,17.31,1.73
+Francisco Beltrão,Xavier,17,10,51.45,18.49,1.85
+Francisco Beltrão,Xavier,18,10,47.7,17.08,1.71
+Francisco Beltrão,Xavier,19,10,33.49,19.22,1.92
+Francisco Beltrão,Xavier,20,10,44.97,20.21,2.02
+Francisco Beltrão,Xavier,21,11,35.55,24.17,2.2
+Francisco Beltrão,Xavier,22,10,24.18,26.28,2.63
+Francisco Beltrão,Xavier,23,10,40.31,28.14,2.81
+Francisco Beltrão,Xavier,24,11,35.36,34.9,3.17
+Francisco Beltrão,Xavier,25,10,40.0,34.49,3.45
+Francisco Beltrão,Xavier,26,10,51.35,34.35,3.43
+Francisco Beltrão,Xavier,27,10,50.65,35.89,3.59
+Francisco Beltrão,Xavier,28,10,80.29,37.96,3.8
+Francisco Beltrão,Xavier,29,10,78.93,38.69,3.87
+Francisco Beltrão,Xavier,30,11,91.5,44.98,4.09
+Francisco Beltrão,Xavier,31,10,64.22,44.64,4.46
+Francisco Beltrão,Xavier,32,10,58.17,47.33,4.73
+Francisco Beltrão,Xavier,33,10,50.59,47.78,4.78
+Francisco Beltrão,Xavier,34,10,63.27,46.67,4.67
+Francisco Beltrão,Xavier,35,10,50.3,48.09,4.81
+Francisco Beltrão,Xavier,36,11,68.66,50.79,4.62
+Francisco Beltrão,POWER,1,10,52.16,45.95,4.59
+Francisco Beltrão,POWER,2,10,52.5,44.93,4.49
+Francisco Beltrão,POWER,3,11,53.58,50.38,4.58
+Francisco Beltrão,POWER,4,10,43.33,46.74,4.67
+Francisco Beltrão,POWER,5,10,52.74,40.76,4.08
+Francisco Beltrão,POWER,6,8,38.53,32.98,4.12
+Francisco Beltrão,POWER,7,10,40.2,40.07,4.01
+Francisco Beltrão,POWER,8,10,49.0,36.04,3.6
+Francisco Beltrão,POWER,9,11,43.14,36.76,3.34
+Francisco Beltrão,POWER,10,10,35.1,30.53,3.05
+Francisco Beltrão,POWER,11,10,37.7,27.63,2.76
+Francisco Beltrão,POWER,12,10,54.14,23.37,2.34
+Francisco Beltrão,POWER,13,10,35.3,20.01,2.0
+Francisco Beltrão,POWER,14,10,65.85,17.11,1.71
+Francisco Beltrão,POWER,15,11,59.8,16.31,1.48
+Francisco Beltrão,POWER,16,10,40.81,14.02,1.4
+Francisco Beltrão,POWER,17,10,43.09,13.86,1.39
+Francisco Beltrão,POWER,18,10,40.15,13.36,1.34
+Francisco Beltrão,POWER,19,10,26.63,14.11,1.41
+Francisco Beltrão,POWER,20,10,39.87,15.01,1.5
+Francisco Beltrão,POWER,21,11,33.67,18.29,1.66
+Francisco Beltrão,POWER,22,10,18.7,19.8,1.98
+Francisco Beltrão,POWER,23,10,38.26,21.36,2.14
+Francisco Beltrão,POWER,24,11,29.72,26.13,2.38
+Francisco Beltrão,POWER,25,10,33.27,27.04,2.7
+Francisco Beltrão,POWER,26,10,42.68,27.54,2.75
+Francisco Beltrão,POWER,27,10,48.47,30.05,3.01
+Francisco Beltrão,POWER,28,10,63.6,32.46,3.25
+Francisco Beltrão,POWER,29,10,64.98,34.71,3.47
+Francisco Beltrão,POWER,30,11,86.95,40.86,3.71
+Francisco Beltrão,POWER,31,10,60.97,40.67,4.07
+Francisco Beltrão,POWER,32,10,50.16,43.03,4.3
+Francisco Beltrão,POWER,33,10,51.79,44.89,4.49
+Francisco Beltrão,POWER,34,10,54.39,44.66,4.47
+Francisco Beltrão,POWER,35,10,57.75,46.3,4.63
+Francisco Beltrão,POWER,36,11,60.27,49.63,4.51
+Dois Vizinhos,Xavier,1,10,59.8,46.3,4.63
+Dois Vizinhos,Xavier,2,10,73.97,45.59,4.56
+Dois Vizinhos,Xavier,3,11,56.75,51.28,4.66
+Dois Vizinhos,Xavier,4,10,42.31,47.08,4.71
+Dois Vizinhos,Xavier,5,10,63.51,41.95,4.2
+Dois Vizinhos,Xavier,6,8,50.02,33.69,4.21
+Dois Vizinhos,Xavier,7,10,45.76,42.38,4.24
+Dois Vizinhos,Xavier,8,10,45.77,38.47,3.85
+Dois Vizinhos,Xavier,9,11,47.93,39.31,3.57
+Dois Vizinhos,Xavier,10,10,38.11,33.49,3.35
+Dois Vizinhos,Xavier,11,10,32.57,30.88,3.09
+Dois Vizinhos,Xavier,12,10,53.64,26.21,2.62
+Dois Vizinhos,Xavier,13,10,43.39,22.92,2.29
+Dois Vizinhos,Xavier,14,10,64.69,20.04,2.0
+Dois Vizinhos,Xavier,15,11,71.78,19.23,1.75
+Dois Vizinhos,Xavier,16,10,52.48,17.35,1.74
+Dois Vizinhos,Xavier,17,10,47.66,18.6,1.86
+Dois Vizinhos,Xavier,18,10,50.93,17.11,1.71
+Dois Vizinhos,Xavier,19,10,30.61,19.08,1.91
+Dois Vizinhos,Xavier,20,10,43.32,20.04,2.0
+Dois Vizinhos,Xavier,21,11,35.76,24.05,2.19
+Dois Vizinhos,Xavier,22,10,24.51,26.2,2.62
+Dois Vizinhos,Xavier,23,10,41.15,28.04,2.8
+Dois Vizinhos,Xavier,24,11,32.17,34.77,3.16
+Dois Vizinhos,Xavier,25,10,37.34,34.51,3.45
+Dois Vizinhos,Xavier,26,10,46.45,34.68,3.47
+Dois Vizinhos,Xavier,27,10,49.52,35.98,3.6
+Dois Vizinhos,Xavier,28,10,72.39,38.29,3.83
+Dois Vizinhos,Xavier,29,10,75.05,38.83,3.88
+Dois Vizinhos,Xavier,30,11,88.53,45.09,4.1
+Dois Vizinhos,Xavier,31,10,56.79,44.6,4.46
+Dois Vizinhos,Xavier,32,10,58.68,47.29,4.73
+Dois Vizinhos,Xavier,33,10,50.89,47.68,4.77
+Dois Vizinhos,Xavier,34,10,56.39,46.35,4.63
+Dois Vizinhos,Xavier,35,10,53.56,47.59,4.76
+Dois Vizinhos,Xavier,36,11,61.15,50.45,4.59
+Dois Vizinhos,POWER,1,10,50.6,47.48,4.75
+Dois Vizinhos,POWER,2,10,56.54,45.78,4.58
+Dois Vizinhos,POWER,3,11,52.67,51.72,4.7
+Dois Vizinhos,POWER,4,10,45.37,47.32,4.73
+Dois Vizinhos,POWER,5,10,57.0,41.82,4.18
+Dois Vizinhos,POWER,6,8,37.43,33.61,4.2
+Dois Vizinhos,POWER,7,10,38.48,41.96,4.2
+Dois Vizinhos,POWER,8,10,47.48,37.55,3.76
+Dois Vizinhos,POWER,9,11,39.68,38.73,3.52
+Dois Vizinhos,POWER,10,10,30.71,32.25,3.23
+Dois Vizinhos,POWER,11,10,35.75,29.64,2.96
+Dois Vizinhos,POWER,12,10,46.18,25.26,2.53
+Dois Vizinhos,POWER,13,10,35.46,21.54,2.15
+Dois Vizinhos,POWER,14,10,59.47,18.71,1.87
+Dois Vizinhos,POWER,15,11,59.56,17.89,1.63
+Dois Vizinhos,POWER,16,10,43.79,15.36,1.54
+Dois Vizinhos,POWER,17,10,39.07,15.37,1.54
+Dois Vizinhos,POWER,18,10,38.17,14.72,1.47
+Dois Vizinhos,POWER,19,10,25.9,15.5,1.55
+Dois Vizinhos,POWER,20,10,37.83,16.55,1.65
+Dois Vizinhos,POWER,21,11,31.9,20.01,1.82
+Dois Vizinhos,POWER,22,10,17.73,21.7,2.17
+Dois Vizinhos,POWER,23,10,38.23,23.51,2.35
+Dois Vizinhos,POWER,24,11,26.3,28.41,2.58
+Dois Vizinhos,POWER,25,10,29.9,29.53,2.95
+Dois Vizinhos,POWER,26,10,37.75,30.13,3.01
+Dois Vizinhos,POWER,27,10,44.55,32.1,3.21
+Dois Vizinhos,POWER,28,10,59.75,34.13,3.41
+Dois Vizinhos,POWER,29,10,57.22,36.07,3.61
+Dois Vizinhos,POWER,30,11,82.39,43.26,3.93
+Dois Vizinhos,POWER,31,10,54.78,41.74,4.17
+Dois Vizinhos,POWER,32,10,47.56,44.89,4.49
+Dois Vizinhos,POWER,33,10,47.74,46.13,4.61
+Dois Vizinhos,POWER,34,10,53.4,46.07,4.61
+Dois Vizinhos,POWER,35,10,51.14,48.34,4.83
+Dois Vizinhos,POWER,36,11,61.68,51.24,4.66
+Palmas,Xavier,1,10,64.28,40.62,4.06
+Palmas,Xavier,2,10,61.67,41.09,4.11
+Palmas,Xavier,3,11,57.93,44.38,4.03
+Palmas,Xavier,4,10,38.36,41.2,4.12
+Palmas,Xavier,5,10,60.63,36.69,3.67
+Palmas,Xavier,6,8,49.0,29.92,3.74
+Palmas,Xavier,7,10,46.51,36.89,3.69
+Palmas,Xavier,8,10,53.46,33.02,3.3
+Palmas,Xavier,9,11,50.5,33.76,3.07
+Palmas,Xavier,10,10,36.8,28.19,2.82
+Palmas,Xavier,11,10,35.65,25.74,2.57
+Palmas,Xavier,12,10,59.9,21.97,2.2
+Palmas,Xavier,13,10,36.78,18.77,1.88
+Palmas,Xavier,14,10,54.74,16.3,1.63
+Palmas,Xavier,15,11,74.16,16.03,1.46
+Palmas,Xavier,16,10,48.72,14.26,1.43
+Palmas,Xavier,17,10,52.79,14.74,1.47
+Palmas,Xavier,18,10,56.84,13.75,1.38
+Palmas,Xavier,19,10,33.43,15.47,1.55
+Palmas,Xavier,20,10,42.45,16.37,1.64
+Palmas,Xavier,21,11,40.6,19.49,1.77
+Palmas,Xavier,22,10,33.54,21.0,2.1
+Palmas,Xavier,23,10,40.4,22.98,2.3
+Palmas,Xavier,24,11,36.44,28.09,2.55
+Palmas,Xavier,25,10,47.55,27.81,2.78
+Palmas,Xavier,26,10,49.28,27.98,2.8
+Palmas,Xavier,27,10,54.16,29.17,2.92
+Palmas,Xavier,28,10,72.21,31.29,3.13
+Palmas,Xavier,29,10,78.55,32.53,3.25
+Palmas,Xavier,30,11,81.01,38.45,3.5
+Palmas,Xavier,31,10,55.74,38.26,3.83
+Palmas,Xavier,32,10,55.78,40.71,4.07
+Palmas,Xavier,33,10,52.4,41.48,4.15
+Palmas,Xavier,34,10,54.97,41.01,4.1
+Palmas,Xavier,35,10,58.14,42.05,4.2
+Palmas,Xavier,36,11,68.83,45.44,4.13
+Palmas,POWER,1,10,60.74,38.95,3.9
+Palmas,POWER,2,10,47.15,39.51,3.95
+Palmas,POWER,3,11,51.95,42.05,3.82
+Palmas,POWER,4,10,39.21,39.33,3.93
+Palmas,POWER,5,10,60.37,34.84,3.48
+Palmas,POWER,6,8,42.61,27.98,3.5
+Palmas,POWER,7,10,44.64,34.83,3.48
+Palmas,POWER,8,10,50.38,31.6,3.16
+Palmas,POWER,9,11,46.02,31.84,2.89
+Palmas,POWER,10,10,36.82,25.99,2.6
+Palmas,POWER,11,10,37.81,23.95,2.4
+Palmas,POWER,12,10,55.03,20.8,2.08
+Palmas,POWER,13,10,28.71,17.98,1.8
+Palmas,POWER,14,10,54.12,15.56,1.56
+Palmas,POWER,15,11,59.63,15.08,1.37
+Palmas,POWER,16,10,40.42,13.16,1.32
+Palmas,POWER,17,10,45.18,12.79,1.28
+Palmas,POWER,18,10,44.57,12.43,1.24
+Palmas,POWER,19,10,26.88,13.47,1.35
+Palmas,POWER,20,10,38.6,14.14,1.41
+Palmas,POWER,21,11,39.22,17.07,1.55
+Palmas,POWER,22,10,26.55,18.21,1.82
+Palmas,POWER,23,10,38.3,20.3,2.03
+Palmas,POWER,24,11,34.17,24.64,2.24
+Palmas,POWER,25,10,37.56,24.63,2.46
+Palmas,POWER,26,10,42.93,25.39,2.54
+Palmas,POWER,27,10,51.31,26.72,2.67
+Palmas,POWER,28,10,62.72,28.71,2.87
+Palmas,POWER,29,10,68.14,30.42,3.04
+Palmas,POWER,30,11,74.95,36.21,3.29
+Palmas,POWER,31,10,54.22,35.45,3.55
+Palmas,POWER,32,10,54.33,38.41,3.84
+Palmas,POWER,33,10,50.31,39.33,3.93
+Palmas,POWER,34,10,52.26,38.72,3.87
+Palmas,POWER,35,10,56.25,39.78,3.98
+Palmas,POWER,36,11,67.67,43.29,3.94
+Clevelândia,Xavier,1,10,65.04,42.55,4.26
+Clevelândia,Xavier,2,10,56.2,42.84,4.28
+Clevelândia,Xavier,3,11,55.76,47.24,4.29
+Clevelândia,Xavier,4,10,47.11,43.27,4.33
+Clevelândia,Xavier,5,10,62.62,38.61,3.86
+Clevelândia,Xavier,6,8,47.3,31.35,3.92
+Clevelândia,Xavier,7,10,49.67,38.64,3.86
+Clevelândia,Xavier,8,10,56.98,34.74,3.47
+Clevelândia,Xavier,9,11,51.31,35.72,3.25
+Clevelândia,Xavier,10,10,42.67,30.18,3.02
+Clevelândia,Xavier,11,10,44.5,27.54,2.75
+Clevelândia,Xavier,12,10,65.39,23.32,2.33
+Clevelândia,Xavier,13,10,40.44,20.01,2.0
+Clevelândia,Xavier,14,10,60.68,17.41,1.74
+Clevelândia,Xavier,15,11,74.37,16.98,1.54
+Clevelândia,Xavier,16,10,48.85,15.1,1.51
+Clevelândia,Xavier,17,10,52.67,15.78,1.58
+Clevelândia,Xavier,18,10,55.45,14.75,1.47
+Clevelândia,Xavier,19,10,32.9,16.53,1.65
+Clevelândia,Xavier,20,10,40.36,17.46,1.75
+Clevelândia,Xavier,21,11,42.84,20.86,1.9
+Clevelândia,Xavier,22,10,31.14,22.51,2.25
+Clevelândia,Xavier,23,10,41.82,24.53,2.45
+Clevelândia,Xavier,24,11,37.13,30.11,2.74
+Clevelândia,Xavier,25,10,44.45,29.6,2.96
+Clevelândia,Xavier,26,10,49.75,29.9,2.99
+Clevelândia,Xavier,27,10,54.04,31.19,3.12
+Clevelândia,Xavier,28,10,79.43,33.14,3.31
+Clevelândia,Xavier,29,10,81.5,34.53,3.45
+Clevelândia,Xavier,30,11,82.51,40.5,3.68
+Clevelândia,Xavier,31,10,60.23,40.41,4.04
+Clevelândia,Xavier,32,10,60.13,42.87,4.29
+Clevelândia,Xavier,33,10,59.24,43.61,4.36
+Clevelândia,Xavier,34,10,59.7,42.96,4.3
+Clevelândia,Xavier,35,10,58.71,44.17,4.42
+Clevelândia,Xavier,36,11,65.44,47.34,4.3
+Clevelândia,POWER,1,10,56.04,44.55,4.45
+Clevelândia,POWER,2,10,48.03,44.27,4.43
+Clevelândia,POWER,3,11,52.73,48.85,4.44
+Clevelândia,POWER,4,10,40.45,45.13,4.51
+Clevelândia,POWER,5,10,55.42,39.87,3.99
+Clevelândia,POWER,6,8,41.72,31.9,3.99
+Clevelândia,POWER,7,10,44.08,39.37,3.94
+Clevelândia,POWER,8,10,48.96,35.76,3.58
+Clevelândia,POWER,9,11,44.0,36.4,3.31
+Clevelândia,POWER,10,10,39.25,30.28,3.03
+Clevelândia,POWER,11,10,41.49,27.45,2.75
+Clevelândia,POWER,12,10,59.0,23.7,2.37
+Clevelândia,POWER,13,10,30.7,20.37,2.04
+Clevelândia,POWER,14,10,63.05,17.57,1.76
+Clevelândia,POWER,15,11,60.26,16.73,1.52
+Clevelândia,POWER,16,10,42.9,14.48,1.45
+Clevelândia,POWER,17,10,48.58,14.33,1.43
+Clevelândia,POWER,18,10,46.01,13.79,1.38
+Clevelândia,POWER,19,10,28.61,14.74,1.47
+Clevelândia,POWER,20,10,40.79,15.71,1.57
+Clevelândia,POWER,21,11,37.22,19.1,1.74
+Clevelândia,POWER,22,10,24.92,20.37,2.04
+Clevelândia,POWER,23,10,37.31,22.43,2.24
+Clevelândia,POWER,24,11,33.48,27.15,2.47
+Clevelândia,POWER,25,10,37.38,27.77,2.78
+Clevelândia,POWER,26,10,46.52,28.11,2.81
+Clevelândia,POWER,27,10,54.02,30.47,3.05
+Clevelândia,POWER,28,10,66.81,32.52,3.25
+Clevelândia,POWER,29,10,67.63,34.62,3.46
+Clevelândia,POWER,30,11,82.52,40.83,3.71
+Clevelândia,POWER,31,10,60.24,40.51,4.05
+Clevelândia,POWER,32,10,53.24,42.93,4.29
+Clevelândia,POWER,33,10,53.82,44.38,4.44
+Clevelândia,POWER,34,10,53.8,43.98,4.4
+Clevelândia,POWER,35,10,60.53,45.66,4.57
+Clevelândia,POWER,36,11,65.09,48.8,4.44
+Coronel Vivida,Xavier,1,10,67.35,44.95,4.49
+Coronel Vivida,Xavier,2,10,62.84,44.92,4.49
+Coronel Vivida,Xavier,3,11,56.41,49.97,4.54
+Coronel Vivida,Xavier,4,10,46.86,46.29,4.63
+Coronel Vivida,Xavier,5,10,57.63,40.96,4.1
+Coronel Vivida,Xavier,6,8,48.86,32.83,4.1
+Coronel Vivida,Xavier,7,10,59.02,41.26,4.13
+Coronel Vivida,Xavier,8,10,52.66,37.34,3.73
+Coronel Vivida,Xavier,9,11,44.31,38.41,3.49
+Coronel Vivida,Xavier,10,10,34.25,32.63,3.26
+Coronel Vivida,Xavier,11,10,40.3,30.1,3.01
+Coronel Vivida,Xavier,12,10,68.15,25.52,2.55
+Coronel Vivida,Xavier,13,10,39.31,22.24,2.22
+Coronel Vivida,Xavier,14,10,61.18,19.45,1.95
+Coronel Vivida,Xavier,15,11,81.62,18.74,1.7
+Coronel Vivida,Xavier,16,10,54.24,16.75,1.67
+Coronel Vivida,Xavier,17,10,51.91,18.0,1.8
+Coronel Vivida,Xavier,18,10,51.32,16.6,1.66
+Coronel Vivida,Xavier,19,10,35.94,18.82,1.88
+Coronel Vivida,Xavier,20,10,44.82,19.7,1.97
+Coronel Vivida,Xavier,21,11,40.32,23.55,2.14
+Coronel Vivida,Xavier,22,10,26.53,25.33,2.53
+Coronel Vivida,Xavier,23,10,39.46,27.39,2.74
+Coronel Vivida,Xavier,24,11,34.35,34.02,3.09
+Coronel Vivida,Xavier,25,10,39.3,33.1,3.31
+Coronel Vivida,Xavier,26,10,49.06,33.22,3.32
+Coronel Vivida,Xavier,27,10,53.18,34.12,3.41
+Coronel Vivida,Xavier,28,10,74.68,36.47,3.65
+Coronel Vivida,Xavier,29,10,79.38,37.26,3.73
+Coronel Vivida,Xavier,30,11,82.4,43.29,3.94
+Coronel Vivida,Xavier,31,10,64.3,43.34,4.33
+Coronel Vivida,Xavier,32,10,55.47,45.68,4.57
+Coronel Vivida,Xavier,33,10,58.56,46.44,4.64
+Coronel Vivida,Xavier,34,10,59.92,45.53,4.55
+Coronel Vivida,Xavier,35,10,59.7,46.71,4.67
+Coronel Vivida,Xavier,36,11,64.53,49.47,4.5
+Coronel Vivida,POWER,1,10,55.18,44.7,4.47
+Coronel Vivida,POWER,2,10,51.26,43.9,4.39
+Coronel Vivida,POWER,3,11,53.09,48.63,4.42
+Coronel Vivida,POWER,4,10,42.06,45.29,4.53
+Coronel Vivida,POWER,5,10,57.2,39.89,3.99
+Coronel Vivida,POWER,6,8,39.26,32.25,4.03
+Coronel Vivida,POWER,7,10,42.19,40.2,4.02
+Coronel Vivida,POWER,8,10,50.3,36.42,3.64
+Coronel Vivida,POWER,9,11,43.29,37.18,3.38
+Coronel Vivida,POWER,10,10,33.79,30.98,3.1
+Coronel Vivida,POWER,11,10,36.68,28.2,2.82
+Coronel Vivida,POWER,12,10,53.33,24.34,2.43
+Coronel Vivida,POWER,13,10,33.49,20.63,2.06
+Coronel Vivida,POWER,14,10,60.23,17.98,1.8
+Coronel Vivida,POWER,15,11,59.58,17.09,1.55
+Coronel Vivida,POWER,16,10,41.4,14.73,1.47
+Coronel Vivida,POWER,17,10,43.21,14.72,1.47
+Coronel Vivida,POWER,18,10,40.88,14.17,1.42
+Coronel Vivida,POWER,19,10,26.26,15.02,1.5
+Coronel Vivida,POWER,20,10,38.22,15.87,1.59
+Coronel Vivida,POWER,21,11,35.31,19.3,1.75
+Coronel Vivida,POWER,22,10,20.78,20.7,2.07
+Coronel Vivida,POWER,23,10,37.74,22.78,2.28
+Coronel Vivida,POWER,24,11,30.24,27.53,2.5
+Coronel Vivida,POWER,25,10,33.68,28.5,2.85
+Coronel Vivida,POWER,26,10,41.55,29.23,2.92
+Coronel Vivida,POWER,27,10,47.46,30.91,3.09
+Coronel Vivida,POWER,28,10,63.12,33.16,3.32
+Coronel Vivida,POWER,29,10,63.68,34.9,3.49
+Coronel Vivida,POWER,30,11,81.75,41.49,3.77
+Coronel Vivida,POWER,31,10,57.06,40.29,4.03
+Coronel Vivida,POWER,32,10,50.6,43.33,4.33
+Coronel Vivida,POWER,33,10,51.18,44.23,4.42
+Coronel Vivida,POWER,34,10,53.87,43.85,4.39
+Coronel Vivida,POWER,35,10,55.53,45.73,4.57
+Coronel Vivida,POWER,36,11,62.4,48.69,4.43
+Chopinzinho,Xavier,1,10,63.85,43.05,4.31
+Chopinzinho,Xavier,2,10,67.61,43.53,4.35
+Chopinzinho,Xavier,3,11,55.19,47.64,4.33
+Chopinzinho,Xavier,4,10,45.47,44.07,4.41
+Chopinzinho,Xavier,5,10,61.9,39.29,3.93
+Chopinzinho,Xavier,6,8,47.69,31.57,3.95
+Chopinzinho,Xavier,7,10,52.22,39.63,3.96
+Chopinzinho,Xavier,8,10,53.82,35.74,3.57
+Chopinzinho,Xavier,9,11,47.51,36.71,3.34
+Chopinzinho,Xavier,10,10,36.35,31.07,3.11
+Chopinzinho,Xavier,11,10,31.04,28.73,2.87
+Chopinzinho,Xavier,12,10,63.24,24.43,2.44
+Chopinzinho,Xavier,13,10,40.49,21.34,2.13
+Chopinzinho,Xavier,14,10,58.42,18.49,1.85
+Chopinzinho,Xavier,15,11,70.58,17.85,1.62
+Chopinzinho,Xavier,16,10,62.56,15.95,1.59
+Chopinzinho,Xavier,17,10,47.4,16.93,1.69
+Chopinzinho,Xavier,18,10,46.41,15.63,1.56
+Chopinzinho,Xavier,19,10,30.61,17.44,1.74
+Chopinzinho,Xavier,20,10,45.18,18.39,1.84
+Chopinzinho,Xavier,21,11,36.94,22.09,2.01
+Chopinzinho,Xavier,22,10,26.48,23.82,2.38
+Chopinzinho,Xavier,23,10,40.3,25.94,2.59
+Chopinzinho,Xavier,24,11,34.23,31.81,2.89
+Chopinzinho,Xavier,25,10,38.78,31.6,3.16
+Chopinzinho,Xavier,26,10,48.09,31.86,3.19
+Chopinzinho,Xavier,27,10,53.37,32.82,3.28
+Chopinzinho,Xavier,28,10,74.33,35.08,3.51
+Chopinzinho,Xavier,29,10,75.84,35.67,3.57
+Chopinzinho,Xavier,30,11,79.0,41.73,3.79
+Chopinzinho,Xavier,31,10,61.09,41.49,4.15
+Chopinzinho,Xavier,32,10,59.47,43.6,4.36
+Chopinzinho,Xavier,33,10,50.07,44.26,4.43
+Chopinzinho,Xavier,34,10,60.93,43.61,4.36
+Chopinzinho,Xavier,35,10,56.18,44.75,4.47
+Chopinzinho,Xavier,36,11,67.03,47.77,4.34
+Chopinzinho,POWER,1,10,55.18,44.55,4.46
+Chopinzinho,POWER,2,10,51.26,43.76,4.38
+Chopinzinho,POWER,3,11,53.09,48.48,4.41
+Chopinzinho,POWER,4,10,42.06,45.16,4.52
+Chopinzinho,POWER,5,10,57.2,39.77,3.98
+Chopinzinho,POWER,6,8,39.26,32.16,4.02
+Chopinzinho,POWER,7,10,42.19,40.1,4.01
+Chopinzinho,POWER,8,10,50.3,36.32,3.63
+Chopinzinho,POWER,9,11,43.29,37.09,3.37
+Chopinzinho,POWER,10,10,33.79,30.91,3.09
+Chopinzinho,POWER,11,10,36.68,28.14,2.81
+Chopinzinho,POWER,12,10,53.33,24.3,2.43
+Chopinzinho,POWER,13,10,33.49,20.59,2.06
+Chopinzinho,POWER,14,10,60.23,17.95,1.8
+Chopinzinho,POWER,15,11,59.58,17.07,1.55
+Chopinzinho,POWER,16,10,41.4,14.72,1.47
+Chopinzinho,POWER,17,10,43.21,14.71,1.47
+Chopinzinho,POWER,18,10,40.88,14.16,1.42
+Chopinzinho,POWER,19,10,26.26,15.01,1.5
+Chopinzinho,POWER,20,10,38.22,15.86,1.59
+Chopinzinho,POWER,21,11,35.31,19.27,1.75
+Chopinzinho,POWER,22,10,20.78,20.67,2.07
+Chopinzinho,POWER,23,10,37.74,22.74,2.27
+Chopinzinho,POWER,24,11,30.24,27.47,2.5
+Chopinzinho,POWER,25,10,33.68,28.43,2.84
+Chopinzinho,POWER,26,10,41.55,29.16,2.92
+Chopinzinho,POWER,27,10,47.46,30.82,3.08
+Chopinzinho,POWER,28,10,63.12,33.07,3.31
+Chopinzinho,POWER,29,10,63.68,34.8,3.48
+Chopinzinho,POWER,30,11,81.75,41.36,3.76
+Chopinzinho,POWER,31,10,57.06,40.16,4.02
+Chopinzinho,POWER,32,10,50.6,43.19,4.32
+Chopinzinho,POWER,33,10,51.18,44.09,4.41
+Chopinzinho,POWER,34,10,53.87,43.71,4.37
+Chopinzinho,POWER,35,10,55.53,45.58,4.56
+Chopinzinho,POWER,36,11,62.4,48.53,4.41
+Realeza,Xavier,1,10,52.44,48.51,4.85
+Realeza,Xavier,2,10,74.11,47.46,4.75
+Realeza,Xavier,3,11,48.89,53.51,4.86
+Realeza,Xavier,4,10,51.66,48.91,4.89
+Realeza,Xavier,5,10,58.39,43.73,4.37
+Realeza,Xavier,6,8,43.0,35.02,4.38
+Realeza,Xavier,7,10,44.77,44.07,4.41
+Realeza,Xavier,8,10,49.53,39.92,3.99
+Realeza,Xavier,9,11,55.26,41.02,3.73
+Realeza,Xavier,10,10,37.51,34.92,3.49
+Realeza,Xavier,11,10,35.6,32.16,3.22
+Realeza,Xavier,12,10,59.78,27.32,2.73
+Realeza,Xavier,13,10,46.61,23.86,2.39
+Realeza,Xavier,14,10,61.37,20.85,2.09
+Realeza,Xavier,15,11,68.54,20.06,1.82
+Realeza,Xavier,16,10,52.05,18.02,1.8
+Realeza,Xavier,17,10,41.46,19.37,1.94
+Realeza,Xavier,18,10,46.17,17.89,1.79
+Realeza,Xavier,19,10,31.98,19.93,1.99
+Realeza,Xavier,20,10,40.07,20.95,2.1
+Realeza,Xavier,21,11,28.41,25.02,2.27
+Realeza,Xavier,22,10,21.04,27.63,2.76
+Realeza,Xavier,23,10,37.46,29.58,2.96
+Realeza,Xavier,24,11,30.44,36.6,3.33
+Realeza,Xavier,25,10,35.07,36.23,3.62
+Realeza,Xavier,26,10,44.73,36.27,3.63
+Realeza,Xavier,27,10,49.35,37.99,3.8
+Realeza,Xavier,28,10,72.24,40.07,4.01
+Realeza,Xavier,29,10,72.28,40.6,4.06
+Realeza,Xavier,30,11,90.36,47.2,4.29
+Realeza,Xavier,31,10,52.26,46.44,4.64
+Realeza,Xavier,32,10,54.01,48.86,4.89
+Realeza,Xavier,33,10,43.66,49.63,4.96
+Realeza,Xavier,34,10,56.99,48.08,4.81
+Realeza,Xavier,35,10,54.8,49.62,4.96
+Realeza,Xavier,36,11,57.76,52.41,4.76
+Realeza,POWER,1,10,45.06,48.36,4.84
+Realeza,POWER,2,10,55.69,46.56,4.66
+Realeza,POWER,3,11,48.79,52.5,4.77
+Realeza,POWER,4,10,44.98,48.02,4.8
+Realeza,POWER,5,10,50.09,42.45,4.24
+Realeza,POWER,6,8,37.36,34.3,4.29
+Realeza,POWER,7,10,35.32,42.8,4.28
+Realeza,POWER,8,10,46.07,38.43,3.84
+Realeza,POWER,9,11,39.79,39.49,3.59
+Realeza,POWER,10,10,34.03,32.89,3.29
+Realeza,POWER,11,10,39.58,30.25,3.03
+Realeza,POWER,12,10,48.55,25.76,2.58
+Realeza,POWER,13,10,37.25,21.98,2.2
+Realeza,POWER,14,10,63.29,19.03,1.9
+Realeza,POWER,15,11,60.11,18.25,1.66
+Realeza,POWER,16,10,38.23,15.56,1.56
+Realeza,POWER,17,10,37.22,15.71,1.57
+Realeza,POWER,18,10,37.09,15.03,1.5
+Realeza,POWER,19,10,25.34,15.81,1.58
+Realeza,POWER,20,10,35.74,17.0,1.7
+Realeza,POWER,21,11,28.67,20.43,1.86
+Realeza,POWER,22,10,14.92,22.31,2.23
+Realeza,POWER,23,10,37.84,24.09,2.41
+Realeza,POWER,24,11,23.93,29.24,2.66
+Realeza,POWER,25,10,29.41,30.41,3.04
+Realeza,POWER,26,10,38.92,30.66,3.07
+Realeza,POWER,27,10,46.01,32.91,3.29
+Realeza,POWER,28,10,62.36,34.9,3.49
+Realeza,POWER,29,10,58.74,36.58,3.66
+Realeza,POWER,30,11,90.65,43.9,3.99
+Realeza,POWER,31,10,56.85,42.34,4.23
+Realeza,POWER,32,10,50.77,45.34,4.53
+Realeza,POWER,33,10,47.02,46.72,4.67
+Realeza,POWER,34,10,57.87,46.64,4.66
+Realeza,POWER,35,10,54.44,49.18,4.92
+Realeza,POWER,36,11,58.97,52.18,4.74
+Capanema,Xavier,1,10,51.06,49.03,4.9
+Capanema,Xavier,2,10,73.9,47.84,4.78
+Capanema,Xavier,3,11,51.62,53.99,4.91
+Capanema,Xavier,4,10,51.4,49.36,4.94
+Capanema,Xavier,5,10,54.35,44.33,4.43
+Capanema,Xavier,6,8,40.94,35.5,4.44
+Capanema,Xavier,7,10,46.81,44.89,4.49
+Capanema,Xavier,8,10,51.1,40.62,4.06
+Capanema,Xavier,9,11,44.32,41.91,3.81
+Capanema,Xavier,10,10,37.44,35.59,3.56
+Capanema,Xavier,11,10,41.63,32.8,3.28
+Capanema,Xavier,12,10,61.47,27.88,2.79
+Capanema,Xavier,13,10,49.14,24.31,2.43
+Capanema,Xavier,14,10,60.74,21.21,2.12
+Capanema,Xavier,15,11,72.79,20.39,1.85
+Capanema,Xavier,16,10,42.1,18.23,1.82
+Capanema,Xavier,17,10,43.73,19.79,1.98
+Capanema,Xavier,18,10,45.86,18.38,1.84
+Capanema,Xavier,19,10,32.99,20.43,2.04
+Capanema,Xavier,20,10,40.99,21.62,2.16
+Capanema,Xavier,21,11,30.05,25.78,2.34
+Capanema,Xavier,22,10,20.72,28.23,2.82
+Capanema,Xavier,23,10,38.62,30.37,3.04
+Capanema,Xavier,24,11,27.45,37.49,3.41
+Capanema,Xavier,25,10,35.72,37.25,3.72
+Capanema,Xavier,26,10,49.41,36.86,3.69
+Capanema,Xavier,27,10,46.37,38.95,3.9
+Capanema,Xavier,28,10,74.82,40.77,4.08
+Capanema,Xavier,29,10,68.9,41.39,4.14
+Capanema,Xavier,30,11,86.87,48.29,4.39
+Capanema,Xavier,31,10,51.26,47.34,4.73
+Capanema,Xavier,32,10,54.38,49.55,4.95
+Capanema,Xavier,33,10,41.44,50.12,5.01
+Capanema,Xavier,34,10,59.02,48.41,4.84
+Capanema,Xavier,35,10,54.58,50.24,5.02
+Capanema,Xavier,36,11,53.52,52.99,4.82
+Capanema,POWER,1,10,45.06,48.21,4.82
+Capanema,POWER,2,10,55.69,46.41,4.64
+Capanema,POWER,3,11,48.79,52.35,4.76
+Capanema,POWER,4,10,44.98,47.89,4.79
+Capanema,POWER,5,10,50.09,42.33,4.23
+Capanema,POWER,6,8,37.36,34.2,4.27
+Capanema,POWER,7,10,35.32,42.68,4.27
+Capanema,POWER,8,10,46.07,38.32,3.83
+Capanema,POWER,9,11,39.79,39.38,3.58
+Capanema,POWER,10,10,34.03,32.8,3.28
+Capanema,POWER,11,10,39.58,30.17,3.02
+Capanema,POWER,12,10,48.55,25.69,2.57
+Capanema,POWER,13,10,37.25,21.91,2.19
+Capanema,POWER,14,10,63.29,18.97,1.9
+Capanema,POWER,15,11,60.11,18.19,1.65
+Capanema,POWER,16,10,38.23,15.51,1.55
+Capanema,POWER,17,10,37.22,15.66,1.57
+Capanema,POWER,18,10,37.09,14.98,1.5
+Capanema,POWER,19,10,25.34,15.76,1.58
+Capanema,POWER,20,10,35.74,16.95,1.69
+Capanema,POWER,21,11,28.67,20.36,1.85
+Capanema,POWER,22,10,14.92,22.24,2.22
+Capanema,POWER,23,10,37.84,24.02,2.4
+Capanema,POWER,24,11,23.93,29.16,2.65
+Capanema,POWER,25,10,29.41,30.33,3.03
+Capanema,POWER,26,10,38.92,30.59,3.06
+Capanema,POWER,27,10,46.01,32.82,3.28
+Capanema,POWER,28,10,62.36,34.79,3.48
+Capanema,POWER,29,10,58.74,36.47,3.65
+Capanema,POWER,30,11,90.65,43.76,3.98
+Capanema,POWER,31,10,56.85,42.2,4.22
+Capanema,POWER,32,10,50.77,45.2,4.52
+Capanema,POWER,33,10,47.02,46.58,4.66
+Capanema,POWER,34,10,57.87,46.5,4.65
+Capanema,POWER,35,10,54.44,49.04,4.9
+Capanema,POWER,36,11,58.97,52.03,4.73
+Planalto,Xavier,1,10,56.25,48.46,4.85
+Planalto,Xavier,2,10,77.81,47.4,4.74
+Planalto,Xavier,3,11,54.87,53.59,4.87
+Planalto,Xavier,4,10,56.33,48.89,4.89
+Planalto,Xavier,5,10,58.9,43.7,4.37
+Planalto,Xavier,6,8,45.2,34.98,4.37
+Planalto,Xavier,7,10,48.56,44.08,4.41
+Planalto,Xavier,8,10,55.44,39.78,3.98
+Planalto,Xavier,9,11,48.6,40.93,3.72
+Planalto,Xavier,10,10,41.49,34.81,3.48
+Planalto,Xavier,11,10,42.48,32.06,3.21
+Planalto,Xavier,12,10,61.23,27.25,2.72
+Planalto,Xavier,13,10,53.32,23.75,2.38
+Planalto,Xavier,14,10,64.22,20.71,2.07
+Planalto,Xavier,15,11,77.26,19.99,1.82
+Planalto,Xavier,16,10,49.62,17.95,1.79
+Planalto,Xavier,17,10,44.06,19.31,1.93
+Planalto,Xavier,18,10,45.42,17.84,1.78
+Planalto,Xavier,19,10,33.41,19.84,1.98
+Planalto,Xavier,20,10,43.85,20.9,2.09
+Planalto,Xavier,21,11,31.71,24.91,2.26
+Planalto,Xavier,22,10,20.14,27.53,2.75
+Planalto,Xavier,23,10,41.66,29.5,2.95
+Planalto,Xavier,24,11,28.97,36.52,3.32
+Planalto,Xavier,25,10,37.28,36.15,3.62
+Planalto,Xavier,26,10,51.52,36.09,3.61
+Planalto,Xavier,27,10,47.77,38.0,3.8
+Planalto,Xavier,28,10,79.36,39.99,4.0
+Planalto,Xavier,29,10,75.85,40.71,4.07
+Planalto,Xavier,30,11,90.89,47.31,4.3
+Planalto,Xavier,31,10,56.88,46.55,4.66
+Planalto,Xavier,32,10,56.88,48.91,4.89
+Planalto,Xavier,33,10,44.66,49.67,4.97
+Planalto,Xavier,34,10,62.35,48.05,4.81
+Planalto,Xavier,35,10,58.53,49.74,4.97
+Planalto,Xavier,36,11,54.77,52.53,4.78
+Planalto,POWER,1,10,45.06,48.44,4.84
+Planalto,POWER,2,10,55.69,46.63,4.66
+Planalto,POWER,3,11,48.79,52.58,4.78
+Planalto,POWER,4,10,44.98,48.09,4.81
+Planalto,POWER,5,10,50.09,42.51,4.25
+Planalto,POWER,6,8,37.36,34.35,4.29
+Planalto,POWER,7,10,35.32,42.86,4.29
+Planalto,POWER,8,10,46.07,38.48,3.85
+Planalto,POWER,9,11,39.79,39.54,3.59
+Planalto,POWER,10,10,34.03,32.93,3.29
+Planalto,POWER,11,10,39.58,30.29,3.03
+Planalto,POWER,12,10,48.55,25.79,2.58
+Planalto,POWER,13,10,37.25,22.01,2.2
+Planalto,POWER,14,10,63.29,19.05,1.91
+Planalto,POWER,15,11,60.11,18.27,1.66
+Planalto,POWER,16,10,38.23,15.58,1.56
+Planalto,POWER,17,10,37.22,15.73,1.57
+Planalto,POWER,18,10,37.09,15.04,1.5
+Planalto,POWER,19,10,25.34,15.83,1.58
+Planalto,POWER,20,10,35.74,17.02,1.7
+Planalto,POWER,21,11,28.67,20.45,1.86
+Planalto,POWER,22,10,14.92,22.34,2.23
+Planalto,POWER,23,10,37.84,24.11,2.41
+Planalto,POWER,24,11,23.93,29.28,2.66
+Planalto,POWER,25,10,29.41,30.45,3.04
+Planalto,POWER,26,10,38.92,30.7,3.07
+Planalto,POWER,27,10,46.01,32.96,3.3
+Planalto,POWER,28,10,62.36,34.95,3.49
+Planalto,POWER,29,10,58.74,36.64,3.66
+Planalto,POWER,30,11,90.65,43.97,4.0
+Planalto,POWER,31,10,56.85,42.41,4.24
+Planalto,POWER,32,10,50.77,45.42,4.54
+Planalto,POWER,33,10,47.02,46.8,4.68
+Planalto,POWER,34,10,57.87,46.72,4.67
+Planalto,POWER,35,10,54.44,49.25,4.93
+Planalto,POWER,36,11,58.97,52.26,4.75
